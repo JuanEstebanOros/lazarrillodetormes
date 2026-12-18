@@ -34,19 +34,24 @@ export async function createMomento(formData: FormData) {
   });
 
   revalidatePath("/admin/momentos");
-  revalidatePath("/");
+  revalidatePath("/", "layout");
 }
 
-export async function updateMomentoCaption(id: string, formData: FormData) {
+/** Edita el pie de foto y, si llega una imagen nueva (ImageField), también la foto. */
+export async function updateMomento(id: string, formData: FormData) {
   await requireSession();
 
   const caption = String(formData.get("caption") || "").trim();
+  const imagenUrl = String(formData.get("imagenUrl") || "").trim();
   if (!caption) throw new Error("El pie de foto es obligatorio.");
 
-  await prisma.momentoLazarillo.update({ where: { id }, data: { caption } });
+  await prisma.momentoLazarillo.update({
+    where: { id },
+    data: imagenUrl ? { caption, imagenUrl } : { caption },
+  });
 
   revalidatePath("/admin/momentos");
-  revalidatePath("/");
+  revalidatePath("/", "layout");
 }
 
 export async function deleteMomento(id: string) {
@@ -55,7 +60,7 @@ export async function deleteMomento(id: string) {
   await prisma.momentoLazarillo.delete({ where: { id } });
 
   revalidatePath("/admin/momentos");
-  revalidatePath("/");
+  revalidatePath("/", "layout");
 }
 
 export async function moveMomento(id: string, direction: "up" | "down") {
@@ -77,5 +82,5 @@ export async function moveMomento(id: string, direction: "up" | "down") {
   ]);
 
   revalidatePath("/admin/momentos");
-  revalidatePath("/");
+  revalidatePath("/", "layout");
 }

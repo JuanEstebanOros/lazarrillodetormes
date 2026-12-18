@@ -1,35 +1,51 @@
-import type { Metadata } from "next";
-import { Poppins, Work_Sans } from "next/font/google";
+import type { Metadata, Viewport } from "next";
+import localFont from "next/font/local";
 import GooeyFilter from "@/components/GooeyFilter";
+import CrestTransition from "@/components/CrestTransition";
+import Toaster from "@/components/Toaster";
 import "./globals.css";
+import "./rediseno.css";
 
-const poppins = Poppins({
-  variable: "--font-poppins",
-  subsets: ["latin"],
-  weight: ["500", "600", "700", "800"],
+const bree = localFont({
+  src: "./(portal)/fonts/BreeSerif.woff2",
+  variable: "--font-bree-serif",
+  weight: "400",
+  display: "swap",
 });
 
-const workSans = Work_Sans({
-  variable: "--font-work-sans",
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700"],
+const mulish = localFont({
+  src: "./(portal)/fonts/Mulish.woff2",
+  variable: "--font-mulish",
+  weight: "200 1000",
+  display: "swap",
 });
 
 export const metadata: Metadata = {
-  title: "Institución Educativa Lazarillo de Tormes | Puerto Carreño, Vichada",
+  title: {
+    default: "Institución Educativa Lazarillo de Tormes | Puerto Carreño, Vichada",
+    template: "%s · Lazarillo de Tormes",
+  },
   description:
-    "Institución educativa privada en Puerto Carreño, Vichada. Educamos con amor, formamos en valores y sembramos autonomía desde preescolar hasta bachillerato.",
+    "Institución educativa privada en Puerto Carreño, Vichada. Educamos con amor, formamos en valores y sembramos autonomía desde preescolar hasta noveno grado.",
+};
+
+export const viewport: Viewport = {
+  themeColor: "#f0b429",
+  // La página llega hasta los bordes del iPhone (notch y barra de inicio); cada barra fija
+  // respeta env(safe-area-inset-*) para no quedar debajo.
+  viewportFit: "cover",
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html
       lang="es"
-      className={`${poppins.variable} ${workSans.variable} h-full antialiased`}
+      className={`${bree.variable} ${mulish.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col bg-cream text-ink">
         <GooeyFilter />
-        {children}
+        <CrestTransition>{children}</CrestTransition>
+        <Toaster />
       </body>
     </html>
   );

@@ -4,7 +4,7 @@ import crypto from "node:crypto";
 import { PrismaClient } from "../src/generated/prisma/client";
 import { PrismaPg } from "@prisma/adapter-pg";
 import { contentSchema } from "../src/lib/content-schema";
-import { gallery } from "../src/lib/site-data";
+import { gallery, noticiasIniciales } from "../src/lib/site-data";
 
 const adapter = new PrismaPg({ connectionString: process.env.DATABASE_URL });
 const prisma = new PrismaClient({ adapter });
@@ -83,10 +83,8 @@ async function seedMomentos() {
   console.log(`[seed] MomentoLazarillo: ${fotos.length} fotos migradas desde site-data.ts.`);
 }
 
-const NOTICIAS_INICIALES = [
-  { titulo: "Nuestra promesa al futuro", fecha: "2026-04-27", imagenUrl: "/images/noticias/noticia1.jpg" },
-  { titulo: "Ciencia que encanta: nuestro laboratorio", fecha: "2026-05-11", imagenUrl: "/images/noticias/noticia2.jpg" },
-];
+// Compartidas con News.tsx, que las usa de respaldo si la base de datos no responde.
+const NOTICIAS_INICIALES = noticiasIniciales;
 
 async function seedNoticias() {
   const count = await prisma.noticia.count();

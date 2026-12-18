@@ -1,9 +1,8 @@
-import Image from "next/image";
 import { timeline } from "@/lib/site-data";
 
 export default function History() {
   return (
-    <div className="grid gap-12 items-start mb-14 [grid-template-columns:repeat(auto-fit,minmax(320px,1fr))]">
+    <div className="grid gap-12 items-start mb-14 [grid-template-columns:repeat(auto-fit,minmax(320px,1fr))]" data-reveal-group>
       <div>
         <h3 className="font-display text-xl sm:text-[22px] font-bold mb-3.5">Nuestra historia</h3>
         <p className="text-[15px] leading-relaxed text-ink-soft mb-4">

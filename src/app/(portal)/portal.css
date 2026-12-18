@@ -1,0 +1,58 @@
+.school-portal :is(h1, h2, h3, .font-display) {
+  letter-spacing: normal;
+  font-weight: 400;
+}
+
+.student-welcome {
+  background:
+    radial-gradient(circle at 97% 12%, #f5bd30 0 6rem, transparent 6.05rem),
+    radial-gradient(circle at 94% 86%, #ffedb0 0 1.4rem, transparent 1.45rem),
+    #ffd66e;
+  box-shadow: 5px 5px 0 #292722;
+}
+
+@media print {
+  body:has(.rectoria-report) aside,
+  body:has(.rectoria-report) .rectoria-print-hide {
+    display: none !important;
+  }
+  body:has(.rectoria-report) .school-portal main {
+    grid-column: 1 / -1;
+    padding: 0;
+  }
+  .rectoria-report > * {
+    break-inside: avoid;
+  }
+  .rectoria-report {
+    print-color-adjust: exact;
+  }
+}
+
+/* Celular: hoja "Más" de PortalShell y avisos por encima de la barra de abajo. */
+@media (max-width: 900px) {
+  body:has(.portal-tabbar) .lz-toast {
+    bottom: calc(76px + env(safe-area-inset-bottom));
+  }
+}
+.portal-sheet {
+  animation: portalSheetIn 0.28s cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+.portal-sheet-backdrop {
+  animation: portalFadeIn 0.2s ease both;
+}
+@keyframes portalSheetIn {
+  from {
+    transform: translateY(100%);
+  }
+}
+@keyframes portalFadeIn {
+  from {
+    opacity: 0;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .portal-sheet,
+  .portal-sheet-backdrop {
+    animation: none;
+  }
+}

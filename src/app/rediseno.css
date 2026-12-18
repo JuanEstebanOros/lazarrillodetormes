@@ -1,0 +1,605 @@
+/* ============================================================
+   Rediseño por secciones (referencia: rediseno/referencia/assets/portal.css).
+   Aquí solo vive lo que Tailwind no expresa bien: keyframes, pseudo-
+   elementos y los componentes adaptados de Uiverse. El acomodo de cada
+   sección está en sus componentes, con utilidades de Tailwind.
+   ============================================================ */
+html {
+  scroll-padding-top: 150px;
+}
+
+/* Menú: enlace de la página actual */
+.nav-link.is-current::before {
+  width: 100%;
+}
+.nav-link.is-current {
+  font-weight: 600;
+}
+
+/* Entrada de cada página (app/(sitio)/template.tsx) y de cada pestaña del portal */
+.lz-view {
+  animation: viewIn 0.55s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+.lz-panel {
+  animation: viewIn 0.45s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+@keyframes viewIn {
+  from {
+    opacity: 0;
+    transform: translateY(22px);
+    filter: blur(2px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+    filter: none;
+  }
+}
+
+/* Aviso flotante (Toaster.tsx) */
+.lz-toast {
+  position: fixed;
+  left: 50%;
+  bottom: 24px;
+  transform: translate(-50%, 20px);
+  background: var(--color-ink);
+  color: var(--color-cream);
+  padding: 12px 18px;
+  border-radius: 12px;
+  font: 500 14.5px/1.4 var(--font-mulish), sans-serif;
+  opacity: 0;
+  transition: 0.3s;
+  z-index: 9999;
+  pointer-events: none;
+  max-width: calc(100% - 32px);
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+.lz-toast.show {
+  opacity: 1;
+  transform: translate(-50%, 0);
+}
+
+/* ------------------------------------------------------------
+   Transición entre secciones con el escudo (CrestTransition.tsx)
+   ------------------------------------------------------------ */
+/* Principal: el video. Fondo blanco como el del clip; el video recorta los lados
+   (object-fit: cover) y el escudo queda centrado. */
+.crest-video {
+  position: fixed;
+  inset: 0;
+  z-index: 310;
+  background: #fff;
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transition:
+    opacity var(--fade-out, 250ms) ease,
+    visibility 0s linear var(--fade-out, 250ms);
+}
+.crest-video video {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 50%;
+  background: #fff;
+}
+@media (max-width: 767px) {
+  .crest-video video {
+    object-fit: contain;
+  }
+}
+.crest-video.show {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transition:
+    opacity var(--fade-in, 120ms) ease,
+    visibility 0s;
+}
+.crest-video.hide {
+  opacity: 0;
+  visibility: visible;
+  pointer-events: auto;
+}
+
+/* Respaldo: el velo con CSS (si el video no está listo o falla). */
+.crest-veil {
+  position: fixed;
+  inset: 0;
+  z-index: 300;
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+  visibility: hidden;
+  background: radial-gradient(circle at 50% 50%, var(--color-yellow-pale) 0 30%, var(--color-cream) 70%);
+  clip-path: circle(0% at 50% 50%);
+}
+.crest-veil .ring {
+  position: absolute;
+  width: min(56vw, 300px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+  border: 3px solid var(--color-yellow);
+  opacity: 0;
+}
+.crest-veil img {
+  width: min(44vw, 230px);
+  height: auto;
+  border-radius: 50%;
+  filter: drop-shadow(0 18px 30px rgba(51, 49, 44, 0.25));
+  opacity: 0;
+  transform: scale(0.4) rotate(-120deg);
+}
+.crest-veil.in {
+  visibility: visible;
+  pointer-events: auto;
+  animation: veilIn 0.45s cubic-bezier(0.7, 0, 0.25, 1) forwards;
+}
+.crest-veil.in img {
+  animation: crestIn 0.55s 0.08s cubic-bezier(0.2, 0.9, 0.25, 1.25) forwards;
+}
+.crest-veil.in .ring {
+  animation: ringPulse 0.9s 0.25s ease-out forwards;
+}
+.crest-veil.out {
+  visibility: visible;
+  clip-path: circle(150% at 50% 50%);
+  animation: veilOut 0.5s 0.05s cubic-bezier(0.7, 0, 0.25, 1) forwards;
+}
+.crest-veil.out img {
+  opacity: 1;
+  transform: none;
+  animation: crestOut 0.45s ease-in forwards;
+}
+@keyframes veilIn {
+  to {
+    clip-path: circle(150% at 50% 50%);
+  }
+}
+@keyframes veilOut {
+  to {
+    clip-path: circle(0% at 50% 50%);
+  }
+}
+@keyframes crestIn {
+  to {
+    opacity: 1;
+    transform: scale(1) rotate(0);
+  }
+}
+@keyframes crestOut {
+  to {
+    opacity: 0;
+    transform: scale(0.6);
+  }
+}
+@keyframes ringPulse {
+  0% {
+    opacity: 0.9;
+    transform: scale(0.7);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(1.35);
+  }
+}
+
+/* ============================================================
+   From Uiverse.io by ashwin_5681 - https://uiverse.io/ashwin_5681/tough-baboon-50
+   MIT License, Copyright (c) ashwin_5681 (Ashwin A)
+   Adaptado: clases con prefijo lz-, fotos de la galería en vez de tarjetas de color.
+   ============================================================ */
+/* Velocidad: cada tarjeta recorre su ancho en --step. Antes eran 240px cada 1.2s (200px/s);
+   con 320px se usan 1.6s para que se sienta igual. En celular: 190px/1.2s → 230px/1.45s. */
+.lz-slider {
+  --width: 320px;
+  --height: 380px;
+  --step: 1.6s;
+  --duration: calc(var(--quantity) * var(--step));
+  width: 100%;
+  height: var(--height);
+  overflow: hidden;
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 10% 90%, transparent);
+  mask-image: linear-gradient(to right, transparent, #000 10% 90%, transparent);
+}
+.lz-slider__list {
+  display: flex;
+  width: 100%;
+  min-width: calc(var(--width) * var(--quantity));
+  position: relative;
+}
+.lz-slider__item {
+  width: var(--width);
+  height: var(--height);
+  padding: 0 8px;
+  position: absolute;
+  left: 100%;
+  animation: lzAutoRun var(--duration) linear infinite;
+  transition: filter 0.5s;
+  animation-delay: calc((var(--duration) / var(--quantity)) * (var(--position) - 1) - var(--duration)) !important;
+}
+.lz-slider__card {
+  margin: 0;
+  width: 100%;
+  height: 100%;
+  position: relative;
+  overflow: hidden;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  color: #fff;
+  text-align: center;
+  background: var(--color-panel);
+}
+.lz-slider__card img {
+  object-fit: cover;
+  display: block;
+}
+.lz-slider__card figcaption {
+  position: absolute;
+  inset: auto 0 0 0;
+  padding: 40px 15px 15px;
+  font-size: 14px;
+  font-weight: 600;
+  color: #fff;
+  background: linear-gradient(to top, rgba(33, 31, 27, 0.85), transparent);
+}
+@keyframes lzAutoRun {
+  from {
+    left: 100%;
+  }
+  to {
+    left: calc(var(--width) * -1);
+  }
+}
+.lz-slider:hover .lz-slider__item {
+  animation-play-state: paused !important;
+  filter: grayscale(1);
+}
+.lz-slider .lz-slider__item:hover {
+  filter: grayscale(0);
+}
+.lz-slider__hint {
+  text-align: center;
+  font-size: 13px;
+  color: var(--color-faint);
+  margin-top: 14px;
+}
+@media (max-width: 600px) {
+  .lz-slider {
+    --width: 230px;
+    --height: 280px;
+    --step: 1.45s;
+  }
+  .lz-slider__hint {
+    display: none;
+  }
+}
+
+/* ============================================================
+   From Uiverse.io by Cobp - https://uiverse.io/Cobp/mighty-pig-13
+   MIT License, Copyright (c) Cobp (Fabio Cobb)
+   Adaptado de Tailwind a CSS con prefijo lz-; medidas en em para poder escalarlo.
+   ============================================================ */
+.lz-up {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 14px 18px 12px;
+  border: 1.5px dashed var(--color-border);
+  border-radius: 14px;
+  cursor: pointer;
+  background: var(--color-cream);
+  transition: border-color 0.3s, background 0.3s;
+  min-height: 44px;
+}
+.lz-up input {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  cursor: pointer;
+  width: 100%;
+}
+.lz-up:hover,
+.lz-up.is-over {
+  border-color: #f59e0b;
+  background: #fffbeb;
+}
+.lz-up:focus-within {
+  outline: 3px solid var(--color-yellow);
+  outline-offset: 2px;
+}
+.lz-up.is-done {
+  border-style: solid;
+  border-color: #b7d7a8;
+  background: #f3f9ef;
+}
+.lz-folder {
+  font-size: 7px;
+  position: relative;
+  width: 15em;
+  height: 10em;
+  flex: none;
+  margin-top: 1em;
+  transform-origin: bottom;
+  perspective: 1500px;
+  pointer-events: none;
+}
+.lz-folder > div {
+  transition: all 0.3s ease;
+  transform-origin: bottom;
+}
+.lz-folder .work-5 {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  background: #d97706;
+  border-radius: 1em;
+  border-top-left-radius: 0;
+  transform-origin: top;
+}
+.lz-folder .work-5::after {
+  content: "";
+  position: absolute;
+  bottom: 99%;
+  left: 0;
+  width: 5em;
+  height: 1em;
+  background: #d97706;
+  border-radius: 1em 1em 0 0;
+}
+.lz-folder .work-5::before {
+  content: "";
+  position: absolute;
+  top: -0.94em;
+  left: 4.72em;
+  width: 1em;
+  height: 1em;
+  background: #d97706;
+  clip-path: polygon(0 35%, 0% 100%, 50% 100%);
+}
+.lz-folder .work-4,
+.lz-folder .work-3,
+.lz-folder .work-2 {
+  position: absolute;
+  inset: 0.25em;
+  border-radius: 1em;
+  user-select: none;
+}
+.lz-folder .work-4 {
+  background: #a1a1aa;
+}
+.lz-folder .work-3 {
+  background: #d4d4d8;
+}
+.lz-folder .work-2 {
+  background: #e4e4e7;
+}
+.lz-folder .work-1 {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  height: 9.75em;
+  display: flex;
+  align-items: flex-end;
+  border-radius: 1em;
+  border-top-right-radius: 0;
+  background: linear-gradient(to top, #f59e0b, #fbbf24);
+}
+.lz-folder .work-1::after {
+  content: "";
+  position: absolute;
+  bottom: 99%;
+  right: 0;
+  width: 9.125em;
+  height: 1em;
+  background: #fbbf24;
+  border-radius: 1em 1em 0 0;
+}
+.lz-folder .work-1::before {
+  content: "";
+  position: absolute;
+  top: -0.625em;
+  right: 8.875em;
+  width: 0.75em;
+  height: 0.75em;
+  background: #fbbf24;
+  clip-path: polygon(100% 14%, 50% 100%, 100% 100%);
+}
+.lz-up:hover .work-5,
+.lz-up.is-over .work-5 {
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+}
+.lz-up:hover .work-4,
+.lz-up.is-over .work-4 {
+  transform: rotateX(-20deg);
+}
+.lz-up:hover .work-3,
+.lz-up.is-over .work-3 {
+  transform: rotateX(-30deg);
+}
+.lz-up:hover .work-2,
+.lz-up.is-over .work-2 {
+  transform: rotateX(-38deg);
+}
+.lz-up:hover .work-1,
+.lz-up.is-over .work-1 {
+  box-shadow: inset 0 20px 40px #fbbf24, inset 0 -20px 40px #d97706;
+  transform: rotateX(-46deg) translateY(1px);
+}
+
+/* ============================================================
+   From Uiverse.io by Praashoo7 - https://uiverse.io/Praashoo7/short-horse-99
+   MIT License, Copyright (c) Praashoo7 (Prashant)
+   Adaptado: clases con prefijo lzf-, escudo arriba, mensajes y enlaces del colegio.
+   ============================================================ */
+.lzf-form {
+  display: grid;
+  gap: 1rem;
+}
+
+.lzf-input {
+  width: 100%;
+  min-height: 3rem;
+  padding: 0.65rem 0.9rem;
+  border: 1px solid #d8cbb5;
+  border-radius: 12px;
+  background: white;
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 500;
+  color: var(--color-ink);
+}
+
+.lzf-input.bad {
+  border-color: #c2412d;
+}
+
+.lzf-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+  font-size: 0.875rem;
+}
+
+.lzf-row label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  cursor: pointer;
+}
+
+.lzf-row input {
+  accent-color: var(--color-gold);
+}
+
+.lzf-link {
+  color: #805600;
+  font-weight: 800;
+  text-decoration: underline;
+}
+
+.lzf-btn {
+  min-height: 3.25rem;
+  padding: 0.75rem 1rem;
+  border-radius: 12px;
+  background: #292722;
+  color: white;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.lzf-btn:hover {
+  background: #413b30;
+}
+
+.lzf-form :focus-visible {
+  outline: 3px solid var(--color-yellow);
+  outline-offset: 2px;
+}
+
+/* ------------------------------------------------------------
+   Portada (Hero.tsx)
+   ------------------------------------------------------------ */
+.lz-hero-bg {
+  @media (min-width: 768px) {
+    transform: scale(1.06);
+    animation: heroZoom 14s ease-out forwards;
+  }
+}
+@keyframes heroZoom {
+  to {
+    transform: scale(1);
+  }
+}
+/* En celular el degradado va de abajo hacia arriba; desde 768 px, de izquierda a derecha. */
+.lz-hero-shade {
+  background: linear-gradient(0deg, var(--color-ink), transparent 32%);
+}
+@media (min-width: 768px) {
+  .lz-hero-shade {
+    background:
+      linear-gradient(90deg, rgba(33, 31, 27, 0.92) 0%, rgba(33, 31, 27, 0.78) 38%, rgba(33, 31, 27, 0.25) 68%, rgba(33, 31, 27, 0.05) 100%),
+      linear-gradient(0deg, rgba(33, 31, 27, 0.45), transparent 35%);
+  }
+}
+.lz-hero-in {
+  animation: heroIn 0.8s cubic-bezier(0.2, 0.7, 0.2, 1) both;
+}
+@keyframes heroIn {
+  from {
+    opacity: 0;
+    transform: translateY(24px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+.lz-birds {
+  animation: birds 9s ease-in-out infinite alternate;
+}
+@keyframes birds {
+  to {
+    transform: translate(40px, -14px);
+  }
+}
+
+/* ------------------------------------------------------------
+   Animación al bajar (ScrollReveal.tsx). Las clases las pone el
+   script, así que sin JavaScript todo se ve normal.
+   ------------------------------------------------------------ */
+.rv {
+  opacity: 0;
+  transform: translateY(28px);
+  transition:
+    opacity 0.7s cubic-bezier(0.2, 0.7, 0.2, 1),
+    transform 0.7s cubic-bezier(0.2, 0.7, 0.2, 1);
+  transition-delay: var(--rv-d, 0ms);
+}
+.rv.rv-pic {
+  transform: translateY(28px) scale(0.96);
+}
+.rv.is-in {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lz-view,
+  .lz-panel,
+  .lz-hero-bg,
+  .lz-hero-in,
+  .lz-birds,
+  .crest-veil,
+  .crest-veil img,
+  .crest-veil .ring {
+    animation: none !important;
+  }
+  .lz-hero-bg {
+    transform: none;
+  }
+  .rv,
+  .rv.rv-pic {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  /* Igual que el prototipo: el slider no se detiene, va tres veces más lento. */
+  .lz-slider__item {
+    animation-duration: calc(var(--duration) * 3);
+  }
+  .lz-toast,
+  .lz-folder > div {
+    transition: none;
+  }
+}
+
+/* Visor de noticias a pantalla completa (NoticiaImagen.tsx): sin scroll de la página detrás. */
+html:has(dialog.noticia-lightbox[open]) {
+  overflow: hidden;
+}

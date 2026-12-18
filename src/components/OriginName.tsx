@@ -2,7 +2,7 @@ import Image from "next/image";
 
 export default function OriginName() {
   return (
-    <div className="grid gap-10 items-center bg-cream-soft rounded-[20px] p-6 sm:p-10 mb-14 [grid-template-columns:repeat(auto-fit,minmax(280px,1fr))]">
+    <div className="grid gap-10 items-center bg-cream-soft rounded-[20px] p-6 sm:p-10 mb-14 [grid-template-columns:repeat(auto-fit,minmax(280px,1fr))]" data-reveal-group>
       <div className="relative w-full max-w-[380px] mx-auto aspect-[1128/1394] rounded-2xl bg-panel">
         <Image
           src="/images/IMGABUELO.jpeg"

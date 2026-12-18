@@ -1,13 +1,26 @@
 import Image from "next/image";
+import NoticiaImagen from "./NoticiaImagen";
 import { prisma } from "@/lib/prisma";
 import type { Noticia } from "@/generated/prisma/client";
+import { noticiasIniciales } from "@/lib/site-data";
 
-async function getNoticias(): Promise<Noticia[]> {
+type NoticiaVista = Pick<Noticia, "id" | "titulo" | "fecha" | "imagenUrl">;
+
+/**
+ * Respaldo: las noticias del seed, de la más reciente a la más antigua. Solo se usan si la
+ * consulta falla (p. ej. en local sin base de datos). Si la base responde sin noticias, la
+ * sección muestra el estado vacío: así lo que borra el admin no reaparece.
+ */
+const respaldo: NoticiaVista[] = noticiasIniciales
+  .map((n, i) => ({ id: `inicial-${i}`, titulo: n.titulo, fecha: new Date(n.fecha), imagenUrl: n.imagenUrl }))
+  .sort((a, b) => b.fecha.getTime() - a.fecha.getTime());
+
+async function getNoticias(): Promise<NoticiaVista[]> {
   try {
     return await prisma.noticia.findMany({ orderBy: { fecha: "desc" } });
   } catch (error) {
-    console.error("[News] No se pudo leer Noticia desde Prisma:", error);
-    return [];
+    console.error("[News] No se pudo leer Noticia desde Prisma, se usan las noticias de respaldo:", error);
+    return respaldo;
   }
 }
 
@@ -32,7 +45,7 @@ export default async function News() {
       <div className="relative z-10 max-w-[1160px] mx-auto">
         <div className="max-w-xl mb-11">
           <span className="text-gold font-bold text-xs uppercase tracking-wider">Noticias</span>
-          <h2 className="font-display text-3xl sm:text-4xl font-extrabold mt-3 mb-2.5 leading-tight">
+          <h2 data-reveal className="font-display text-3xl sm:text-4xl font-extrabold mt-3 mb-2.5 leading-tight">
             Lo que está pasando en el colegio
           </h2>
           <p className="text-base text-muted leading-relaxed">
@@ -41,24 +54,28 @@ export default async function News() {
         </div>
 
         {noticias.length === 0 ? (
-          <p className="text-[15px] text-muted">Muy pronto compartiremos noticias aquí.</p>
+          <div
+            data-reveal
+            className="bg-white/80 border border-dashed border-border rounded-[18px] px-6 py-12 flex flex-col items-center gap-3 text-center"
+          >
+            <Image src="/images/adornos/libro.svg" alt="" aria-hidden="true" width={92} height={54} className="w-[72px] h-auto" />
+            <p className="font-display text-lg font-bold text-ink">Pronto publicaremos novedades del colegio</p>
+            <p className="text-[15px] text-muted max-w-md">
+              Aquí encontrarás comunicados, fechas importantes y los logros de nuestra comunidad educativa.
+            </p>
+          </div>
         ) : (
-          <div className="grid gap-6 [grid-template-columns:repeat(auto-fit,minmax(280px,1fr))]">
+          <div className="grid gap-6 [grid-template-columns:repeat(auto-fit,minmax(280px,1fr))]" data-reveal-group>
             {noticias.map((noticia) => (
               <article
                 key={noticia.id}
                 className="bg-white border border-border rounded-[18px] overflow-hidden flex flex-col gap-3"
               >
-                <div className="relative w-full">
-                  <Image
-                    src={noticia.imagenUrl}
-                    alt={noticia.titulo}
-                    width={800}
-                    height={1131}
-                    className="w-full h-auto"
-                    unoptimized={noticia.imagenUrl.startsWith("/uploads/")}
-                  />
-                </div>
+                <NoticiaImagen
+                  src={noticia.imagenUrl}
+                  alt={noticia.titulo}
+                  unoptimized={noticia.imagenUrl.startsWith("/uploads/")}
+                />
                 <div className="flex flex-col gap-3 px-7 pb-7 pt-3">
                   <div className="flex items-center gap-2.5 flex-wrap">
                     <span className="bg-cream-soft text-gold font-bold text-[11.5px] uppercase tracking-wider px-3 py-1.5 rounded-full">

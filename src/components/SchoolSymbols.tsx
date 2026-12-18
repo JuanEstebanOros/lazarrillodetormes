@@ -63,7 +63,7 @@ export default async function SchoolSymbols() {
           <h3 className="font-display text-2xl sm:text-[28px] font-bold mt-3 leading-snug">&ldquo;{motto}&rdquo;</h3>
         </div>
 
-        <div className="grid gap-8 sm:gap-10 items-stretch [grid-template-columns:repeat(auto-fit,minmax(300px,1fr))]">
+        <div className="grid gap-8 sm:gap-10 items-stretch [grid-template-columns:repeat(auto-fit,minmax(300px,1fr))]" data-reveal-group>
           <SymbolFrame
             title={escudo.title}
             description={escudo.description}

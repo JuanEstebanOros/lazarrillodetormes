@@ -1,0 +1,239 @@
+/*
+ * Hoja de los certificados: copia de rediseno/certificados/certificados.html
+ * (boceto CERTIFICADOS.docx). A4, Verdana, medidas en mm y pt como en el Word.
+ * Todo va bajo .lzc-hoja para no chocar con Tailwind (preflight quita márgenes y negritas).
+ */
+
+.lzc-hoja {
+  width: 210mm;
+  height: 297mm;
+  background: #fff;
+  position: relative;
+  padding: 12mm 30mm 26mm;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  font-family: Verdana, "DejaVu Sans", Geneva, sans-serif;
+  color: #111;
+  line-height: normal;
+  text-align: left;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+.lzc-hoja *,
+.lzc-hoja *::before,
+.lzc-hoja *::after {
+  box-sizing: border-box;
+}
+.lzc-hoja img {
+  max-width: none;
+}
+
+.lzc-marca {
+  position: absolute;
+  left: 50%;
+  top: 52%;
+  width: 150mm;
+  height: auto;
+  transform: translate(-50%, -50%);
+  opacity: 0.12;
+  pointer-events: none;
+}
+
+.lzc-enc {
+  display: grid;
+  grid-template-columns: 34mm 1fr 30mm;
+  align-items: center;
+  gap: 4mm;
+  margin: 0 -18mm;
+  padding-bottom: 2.5mm;
+  border-bottom: 1.2px solid #222;
+  position: relative;
+}
+.lzc-enc .lzc-gob {
+  width: 34mm;
+  height: auto;
+}
+.lzc-enc .lzc-esc {
+  width: 27mm;
+  height: auto;
+  justify-self: end;
+}
+.lzc-enc .lzc-txt {
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 8.4pt;
+  line-height: 1.35;
+}
+.lzc-enc .lzc-rep {
+  letter-spacing: 0.32em;
+  font-size: 9pt;
+}
+
+.lzc-hoja b {
+  font-weight: 700;
+}
+.lzc-hoja h1,
+.lzc-hoja h2,
+.lzc-hoja h3 {
+  font-family: inherit;
+  letter-spacing: normal;
+  color: inherit;
+  font-size: 11pt;
+  font-weight: 700;
+  text-align: center;
+  margin: 0 0 4mm;
+}
+.lzc-hoja h1 {
+  margin: 9mm 0 4mm;
+}
+.lzc-hoja h2 {
+  line-height: 1.4;
+}
+.lzc-hoja p {
+  font-size: 10.5pt;
+  line-height: 1.45;
+  text-align: justify;
+  margin: 0 0 4mm;
+  position: relative;
+}
+
+.lzc-hoja table {
+  width: calc(100% + 12mm);
+  margin: 0 -6mm 4mm;
+  border-collapse: collapse;
+  font-size: 9.5pt;
+  position: relative;
+}
+.lzc-hoja th,
+.lzc-hoja td {
+  border: 1px solid #000;
+  padding: 1mm 1.5mm;
+}
+.lzc-hoja th {
+  font-weight: 700;
+  text-align: center;
+}
+.lzc-hoja td:nth-child(2),
+.lzc-hoja td:nth-child(3),
+.lzc-hoja td:nth-child(4) {
+  text-align: center;
+}
+
+.lzc-firma {
+  margin-top: 6mm;
+  text-align: center;
+  font-size: 10.5pt;
+  position: relative;
+}
+.lzc-firma .lzc-linea {
+  width: 70mm;
+  border-top: 1px solid #000;
+  margin: 18mm auto 1.5mm;
+}
+.lzc-firma b {
+  display: block;
+}
+
+.lzc-pie {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 10mm;
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 7.5pt;
+  line-height: 1.4;
+}
+.lzc-pie a {
+  color: #1d4ed8;
+  text-decoration: underline;
+}
+.lzc-codigo {
+  position: absolute;
+  right: 12mm;
+  bottom: 18mm;
+  font-size: 7pt;
+  color: #555;
+  text-align: right;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Marca "VISTA PREVIA" encima de la hoja (paso 2): no se puede usar sin pagar. */
+.lzc-vista {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  pointer-events: none;
+  user-select: none;
+}
+.lzc-vista span {
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 800;
+  font-size: 66pt;
+  letter-spacing: 0.06em;
+  white-space: nowrap;
+  color: rgba(194, 65, 45, 0.3);
+  border: 6px solid rgba(194, 65, 45, 0.3);
+  padding: 4mm 10mm;
+  transform: rotate(-38deg);
+}
+.lzc-vista::before,
+.lzc-vista::after {
+  content: "VISTA PREVIA · VISTA PREVIA · VISTA PREVIA";
+  position: absolute;
+  left: -20%;
+  white-space: nowrap;
+  font-family: Arial, Helvetica, sans-serif;
+  font-weight: 800;
+  font-size: 30pt;
+  color: rgba(194, 65, 45, 0.16);
+  transform: rotate(-38deg);
+}
+.lzc-vista::before {
+  top: 18%;
+}
+.lzc-vista::after {
+  top: 78%;
+}
+
+/* ---------- Impresión: solo la hoja, en A4 y sin el resto de la página ---------- */
+
+.lzc-print-root {
+  display: none;
+}
+
+/* Página con nombre: no choca con la @page de los boletines (boletin.css) si ambas hojas de estilo están cargadas. */
+@page certificado {
+  size: A4;
+  margin: 0;
+}
+
+@media print {
+  html:has(.lzc-print-root),
+  body:has(> .lzc-print-root) {
+    background: #fff !important;
+    /* body es flex en pantalla; en bloque, la página con nombre (page: certificado) sí aplica. */
+    display: block !important;
+    min-height: 0 !important;
+    height: auto !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+  body:has(> .lzc-print-root) > *:not(.lzc-print-root) {
+    display: none !important;
+  }
+  .lzc-print-root {
+    display: block !important;
+    page: certificado;
+  }
+  .lzc-print-root .lzc-hoja {
+    /* Un pelo menos de 297 mm: evita que el redondeo mande una hoja en blanco de más. */
+    height: 296.5mm;
+    break-after: avoid;
+    break-inside: avoid;
+  }
+}

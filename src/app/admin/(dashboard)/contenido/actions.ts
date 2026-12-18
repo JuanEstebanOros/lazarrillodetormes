@@ -31,5 +31,5 @@ export async function saveSectionContent(sectionKey: string, formData: FormData)
   }
 
   revalidatePath("/admin/contenido");
-  revalidatePath("/");
+  revalidatePath("/", "layout");
 }

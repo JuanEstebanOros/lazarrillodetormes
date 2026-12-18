@@ -29,7 +29,7 @@ export async function createNoticia(formData: FormData) {
   await prisma.noticia.create({ data });
 
   revalidatePath("/admin/noticias");
-  revalidatePath("/");
+  revalidatePath("/", "layout");
 }
 
 export async function updateNoticia(id: string, formData: FormData) {
@@ -39,7 +39,7 @@ export async function updateNoticia(id: string, formData: FormData) {
   await prisma.noticia.update({ where: { id }, data });
 
   revalidatePath("/admin/noticias");
-  revalidatePath("/");
+  revalidatePath("/", "layout");
 }
 
 export async function deleteNoticia(id: string) {
@@ -47,5 +47,5 @@ export async function deleteNoticia(id: string) {
   await prisma.noticia.delete({ where: { id } });
 
   revalidatePath("/admin/noticias");
-  revalidatePath("/");
+  revalidatePath("/", "layout");
 }

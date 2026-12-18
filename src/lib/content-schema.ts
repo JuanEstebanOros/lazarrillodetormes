@@ -1,4 +1,5 @@
-import { motto, symbols, cifras, levels, missionVision, contact } from "./site-data";
+import { motto, portada, symbols, cifras, levels, missionVision, contact } from "./site-data";
+import { CERTIFICADOS, PRECIOS_CERTIFICADOS } from "./certificados";
 
 export type ContentFieldType = "text" | "textarea" | "image";
 
@@ -22,6 +23,19 @@ export interface ContentSectionDef {
  * the `default` values below (taken from site-data.ts) when Prisma has no row yet.
  */
 export const contentSchema: ContentSectionDef[] = [
+  {
+    section: "portada",
+    label: "Portada",
+    fields: [
+      { key: "lema", label: "Lema (debajo del nombre)", type: "textarea", default: portada.lema },
+      { key: "parrafo", label: "Párrafo", type: "textarea", default: portada.parrafo },
+      ...portada.datos.flatMap((dato, i) => [
+        { key: `dato${i + 1}_valor`, label: `Dato ${i + 1} — valor`, type: "text" as const, default: dato.valor },
+        { key: `dato${i + 1}_texto`, label: `Dato ${i + 1} — descripción`, type: "text" as const, default: dato.texto },
+      ]),
+      { key: "imagen_fondo", label: "Foto de fondo", type: "image", default: portada.imagen },
+    ],
+  },
   {
     section: "mision-vision",
     label: "Misión y visión",
@@ -99,5 +113,16 @@ export const contentSchema: ContentSectionDef[] = [
       { key: "redes_instagram", label: "Instagram (URL completa)", type: "text", default: contact.instagram },
       { key: "redes_youtube", label: "YouTube (URL completa)", type: "text", default: contact.youtube },
     ],
+  },
+  {
+    // Lo lee el portal del estudiante (pestaña Certificados) con preciosDesdeContenido().
+    section: "certificados",
+    label: "Certificados",
+    fields: CERTIFICADOS.map((c) => ({
+      key: `precio_${c.tipo}`,
+      label: `${c.titulo} — precio en pesos (solo números, ej. 15000)`,
+      type: "text" as const,
+      default: String(PRECIOS_CERTIFICADOS[c.tipo]),
+    })),
   },
 ];

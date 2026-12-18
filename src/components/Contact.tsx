@@ -34,8 +34,8 @@ export default async function Contact() {
       <div className="relative z-10 max-w-[1160px] mx-auto">
         <SectionHeading eyebrow="Contáctanos" title="Estamos aquí para acompañarte" />
 
-        <div className="grid gap-10 [grid-template-columns:repeat(auto-fit,minmax(320px,1fr))]">
-          <ContactForm />
+        <div className="grid gap-10 [grid-template-columns:repeat(auto-fit,minmax(320px,1fr))]" data-reveal-group>
+          <ContactForm telefono={telefono} />
 
           <div className="flex flex-col gap-5">
             <div className="bg-ink rounded-[18px] p-8 text-white">

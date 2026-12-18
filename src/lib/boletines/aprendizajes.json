@@ -1,0 +1,2679 @@
+{
+ "grados": {
+  "1": {
+   "directorGrupo": "NAYRIM RINCONES",
+   "areas": [
+    {
+     "area": "ESPAÑOL",
+     "ih": 3,
+     "aprendizajes": {
+      "1": [
+       "Identifica y diferencia las vocales de las consonantes reconociendo su sonido y forma.",
+       "Comprende palabras y oraciones cortas mediante la lectura de textos sencillos.",
+       "Forma y lee silabas simples.",
+       "Desarrolla habilidades y destrezas que favorecen la motricidad fina y el aprestamiento para la lectoescritura."
+      ],
+      "2": [
+       "Reconoce expresiones culturales que se viven en su entorno.",
+       "Identifica las profesiones y oficios más comunes en su medio.",
+       "Identifica el campo y la ciudad, estableciendo semejanzas y diferencias.",
+       "Reconoce personajes fantásticos en diferentes cuentos.",
+       "Usa de las letras R y RR en su escritura y lectura."
+      ],
+      "3": [
+       "Identifica el género y número, los artículos, adjetivos y verbos.",
+       "Aplica las reglas del uso de la M, de la B y V, y reconoce sinónimos y antónimos.",
+       "Reconoce y separa las palabras en sílabas, fortaleciendo la lectura y escritura."
+      ],
+      "4": [
+       "Utiliza correctamente el punto al escribir oraciones, dando claridad a sus ideas.",
+       "Emplea adecuadamente la coma y las mayúsculas en sus escritos.",
+       "Reconoce los medios de comunicación y comprende su importancia y utilidad en la vida cotidiana."
+      ]
+     }
+    },
+    {
+     "area": "MATEMÁTICAS Y GEOMETRÍA",
+     "ih": 4,
+     "aprendizajes": {
+      "1": [
+       "Reconoce y utiliza nociones espaciales básicas como alto, bajo, delante, detrás, arriba, abajo y encima, para ubicarse y describir objetos en su entorno.",
+       "Identifica, representa y compara conjuntos, reconociendo características, relación de pertenencia y cuantificadores como muchos y pocos en situaciones sencillas.",
+       "Diferencia y describe figuras planas y cuerpos geométricos, reconociendo semejanzas como figuras congruentes a partir de la observación."
+      ],
+      "2": [
+       "Identifica palabras con C y con Q estableciendo diferencias.",
+       "Identifica los números hasta el 19.",
+       "Realiza composición y ordena los números hasta el 19.",
+       "Realiza conteo de números hasta el 100.",
+       "Realiza operaciones de suma por 3 cifras.",
+       "Resuelve problemas sencillos de adición."
+      ],
+      "3": [
+       "Reconoce y representa la decena y los números hasta el 19, realizando adiciones y sustracciones sencillas.",
+       "Identifica y continúa patrones numéricos, reconoce desplazamientos y ubica objetos en el espacio según indicaciones.",
+       "Compara y mide longitudes con unidades sencillas e interpreta información presentada en diagramas de barras."
+      ],
+      "4": [
+       "Reconoce, lee y escribe números hasta el 999, identificando la centena, decena y unidad.",
+       "Resuelve adiciones y sustracciones con números hasta el 999 y reconoce las medidas de metros y centímetros.",
+       "Identifica y ordena los días de la semana y los meses del año."
+      ]
+     }
+    },
+    {
+     "area": "CIENCIAS SOCIALES",
+     "ih": 3,
+     "aprendizajes": {
+      "1": [
+       "Identifico algunas características físicas, sociales, culturales y emocionales que hacen de mí un ser único.",
+       "Hago preguntas sobre mí y sobre las organizaciones sociales a las que pertenezco (familia, curso, colegio, barrio)."
+      ],
+      "2": [
+       "Reconoce las normas y acuerdos en grupo.",
+       "Identifica el concepto de familia.",
+       "Conoce los derechos y deberes de la familia.",
+       "Aplica las diferentes normas y reglas que existen en la familia.",
+       "Conoce las clases de familia.",
+       "Reconoce el paisaje que lo rodea."
+      ],
+      "3": [
+       "Reconoce los diferentes trabajos que se practican en el campo y ciudad.",
+       "Identifica el paisaje urbano y rural.",
+       "Conoce los oficios y profesiones que ejecuta cada persona"
+      ],
+      "4": [
+       "Reconoce la historia y la importancia de la historia.",
+       "Identifica y reconoce el tiempo, pasado, presente y futuro.",
+       "Analiza e identifica las normas del pasado.",
+       "Identifica y reconoce las normas del presente."
+      ]
+     }
+    },
+    {
+     "area": "CIENCIAS NATURALES",
+     "ih": 3,
+     "aprendizajes": {
+      "1": [
+       "Reconoce las partes externas del cuerpo y comprende para qué sirve cada una.",
+       "Reconoce algunos sistemas del cuerpo y entiende su función de manera básica.",
+       "Identifica los órganos de los sentidos y explica cómo usarlos y cuidarlos."
+      ],
+      "2": [
+       "Identifica las partes del cuerpo humano externas e internas.",
+       "Reconoce los diferentes cambios del cuerpo humano.",
+       "Conoce las necesidades físicas del cuerpo humano.",
+       "Reconoce los órganos asociados a los sentidos.",
+       "Conoce las plantas en su entorno y promueve su conservación ."
+      ],
+      "3": [
+       "Reconoce los estados físicos de la materia.",
+       "Comprende la importancia del agua.",
+       "Analiza y conoce lo que significa el planeta tierra y lo que en el habita."
+      ],
+      "4": [
+       "Reconoce las características de los ecosistemas acuáticos y terrestres.",
+       "Identifica los cuerpos celestes que forman parte del universo.",
+       "Comprende la importancia que tiene el sol para el planeta tierra"
+      ]
+     }
+    },
+    {
+     "area": "EDU. FISICA, RECREACION Y DEPORTES",
+     "ih": 1,
+     "aprendizajes": {
+      "1": [
+       "Reconoce las diferentes partes del cuerpo humano",
+       "Realiza posiciones básicas de calentamiento",
+       "Realiza diferentes ejercicios de postura.",
+       "Reconoce que el equilibrio es vital en las actividades deportivas.",
+       "Reconoce el manejo y control de direcciones."
+      ],
+      "2": [
+       "Realiza diferentes ejercicios de postura.",
+       "Reconoce que el equilibrio es vital en las actividades deportivas.",
+       "Realiza posiciones básicas de calentamiento"
+      ],
+      "3": [
+       "Demuestra control y fluidez en los movimientos corporales durante el juego.",
+       "Muestra habilidades de atención y observación para imitar con precisión."
+      ],
+      "4": [
+       "Practica y se desempeña en circuitos con elementos.",
+       "Reconoce y disfruta la práctica de competencias entre compañeros."
+      ]
+     }
+    },
+    {
+     "area": "ARTISTICA",
+     "ih": 3,
+     "aprendizajes": {
+      "1": [
+       "Desarrolla técnicas de expresión corporal,vocal y musical.",
+       "Reconoce y ejecuta las notas básicas en la flauta dulce con la posición correcta de los dedos.",
+       "Desarrolla la expresión artística del estudiante mediante la exploración del dibujo y el color."
+      ],
+      "2": [
+       "Imita movimientos rítmicos con facilidad",
+       "Identifica los diferentes instrumentos musicales",
+       "Identifica la cultura musical",
+       "Sigue instrucciones con facilidad"
+      ],
+      "3": [
+       "Practica la técnica del dibujo y coloreado.",
+       "Practica la creación de manualidades.",
+       "Reconoce y ejecuta los pasos básicos de la CHAMPETA, demostrando coordinación corporal, ritmo y expresión artística.",
+       "Interpreta canciones navideñas sencillas en flauta dulce."
+      ],
+      "4": [
+       "Practica la creación de manualidades.",
+       "Reconoce y utiliza materiales en diferentes creaciones artísticas.",
+       "Interpreta canciones navideñas utilizando el lenguaje corporal.",
+       "Interpreta en la flauta canciones navideñas."
+      ]
+     }
+    },
+    {
+     "area": "INGLES",
+     "ih": 2,
+     "aprendizajes": {
+      "1": [
+       "Utiliza con naturalidad algunas frases y comandos en inglés.",
+       "Reconoce los números del 1 al 10 en inglés.",
+       "Identifica algunas figuras geométricas en inglés.",
+       "Comprende y se comunica a través de conversaciones sencillas como saludos, despedidas en inglés)."
+      ],
+      "2": [
+       "Comprende canciones y rondas infantiles en inglés muy sencillas y lo demuestra con gestos y movimientos.",
+       "Identifica palabras sencillas en inglés, relacionadas entre sí sobre temas comunes como el salón de clase y los colores en inglés.",
+       "Diferencia los pronombres personales: He/She y los identifica en oraciones sencillas",
+       "Utiliza con naturalidad algunos frases y comandos en inglés"
+      ],
+      "3": [
+       "Identifico palabras en inglés relacionadas entre sí sobre temas que son familiares como los números del 1 al 20 y las partes del colegio en inglés.",
+       "Sigue instrucciones muy sencillas y con repeticiones relacionadas con actividades propuestas por el docente.",
+       "Participa activamente en juegos de palabras y rondas en inglés.",
+       "Comprende algunos comandos y frases en inglés y los utiliza en su entorno escolar."
+      ],
+      "4": [
+       "Sigue instrucciones muy sencillas y con repeticiones relacionadas con actividades propuestas por el docente.",
+       "Comprende algunos comandos y frases en inglés y los utiliza en su entorno escolar."
+      ]
+     }
+    },
+    {
+     "area": "EDUCACION RELIGIOSA",
+     "ih": 1,
+     "aprendizajes": {
+      "1": [
+       "Manifiesta admiración y respeto por la vida creada por Dios.",
+       "Expresa y reconoce que el amor a Dios se manifiesta en sus relaciones familiares y con amigos."
+      ],
+      "2": [
+       "Reconoce la Oración como el medio de comunicación con su Padre Celestial.",
+       "Reconoce la importancia de servir al prójimo",
+       "Comprende la importancia de respetar a los demás para que todos vivan en armonía."
+      ],
+      "3": [
+       "Reconoce el valor del amor a Dios",
+       "Reconoce el valor de la amistad y comprende que Jesús nos ama y nos enseña a amar y respetar a los demás."
+      ],
+      "4": [
+       "Reconoce y valora las maravillas de la creación de Dios, identificando los animales, las plantas, la naturaleza y todo lo que nos rodea como regalos de su amor."
+      ]
+     }
+    },
+    {
+     "area": "ETICA E INTELIGENCIA EMOCIONAL",
+     "ih": 2,
+     "aprendizajes": {
+      "1": [
+       "Identifica y nombra emociones básicas como alegría, tristeza, enojo y miedo en sí mismo y en los demás, a través de situaciones cotidianas.",
+       "Reconoce características propias (gustos, habilidades y cualidades), fortaleciendo su autoconocimiento y valoración personal."
+      ],
+      "2": [
+       "Identifica el concepto de familia.",
+       "Se identifica como miembro de una la familia.",
+       "Reconoce que el pertenecer a una familia es un privilegio."
+      ],
+      "3": [
+       "Reconoce las normas de convivencia que se practica en la escuela.",
+       "Fortalece su autoestima, reconoce sus emociones y desarrolla habilidades para afrontar las dificultades."
+      ],
+      "4": [
+       "Reconoce y disfruta la lectura de cuentos comprendiendo los valores.",
+       "Representa y practica debates en el aula de clases."
+      ]
+     }
+    },
+    {
+     "area": "INFORMÁTICA",
+     "ih": 2,
+     "aprendizajes": {
+      "1": [
+       "Identifica los cubiertos de mesa y su uso en la vida diaria.",
+       "Reconoce las partes de la casa como puertas, ventanas, y espacios básicos.",
+       "Describe prendas de vestir y su importancia para el cuidado personal"
+      ],
+      "2": [
+       "Identifica las herramientas del hogar y las usa frecuentemente.",
+       "Identifica las herramientas agropecuarias",
+       "Reconoce los medios de comunicación más comunes en su entorno.",
+       "Reconoce la importancia de la comunicaciones para estar informados."
+      ],
+      "3": [
+       "Identifica los electrodomésticos de su hogar.",
+       "Reconoce la utilidad de los electrodomésticos Practica normas de seguridad al usar electrodomésticos."
+      ],
+      "4": [
+       "Reconoce el computador como una herramienta tecnológica e identifica sus principales partes físicas (hardware).",
+       "Identifica la función de los dispositivos de entrada, salida y almacenamiento del computador."
+      ]
+     }
+    },
+    {
+     "area": "LECTORES IDÓNEOS",
+     "ih": 1,
+     "aprendizajes": {
+      "1": [
+       "Comprende el texto leído y sigue instrucciones para su desarrollo."
+      ],
+      "2": [
+       "Lee y comprende diferentes textos, mejorando la habilidad lectora cada día."
+      ],
+      "3": [
+       "Fortalece la lectura y la comprensión de textos acordes a su nivel."
+      ],
+      "4": [
+       "Fortalece la comprensión lectora mediante la lectura de diversos textos, desarrollando el gusto por leer y enriqueciendo su vocabulario."
+      ]
+     }
+    }
+   ]
+  },
+  "2": {
+   "directorGrupo": "REBECA ALVAREZ",
+   "areas": [
+    {
+     "area": "ESPAÑOL",
+     "ih": 3,
+     "aprendizajes": {
+      "1": [
+       "Lee y escribe palabras usando ca, co, cu, que, qui, y forma silabas correctamente.",
+       "Identifica el lexema de palabras y reconoce sustantivo en oraciones.",
+       "Reconoce el sinónimo y el antónimo de palabras.",
+       "Usa el guión correctamente, distingue géneros literarios y anécdotas sencillas."
+      ],
+      "2": [
+       "Escribe palabras con las combinaciones ga, go, gu, gue, gui, ge, gi, je, ji y hace uso correcto de la R y RR.",
+       "Elabora e identifica las partes de una carta.",
+       "Identifica el verbo como una acción.",
+       "Diferencia palabras simples de palabras compuestas"
+      ],
+      "3": [
+       "Comprende que la carta es un medio de comunicación escrito.",
+       "Aprende las combinaciones \"ga\" \"go\" \"gu\" y \"gue\" \"gui\".",
+       "Reconoce que la letra \"r\" al inicio de una palabra o entre vocales puede tener un sonido suave, y la \"rr\" indica el sonido fuerte.",
+       "Comprende que los esquemas gráficos como diagramas mapas conceptuales."
+      ],
+      "4": [
+       "Identifica palabras que pertenecen al mismo campo semántico.",
+       "Reconoce los diferentes significados de las palabras polisémicas.",
+       "Identifica las características de los textos expositivos."
+      ]
+     }
+    },
+    {
+     "area": "MATEMATICAS Y GEOMETRIA",
+     "ih": 4,
+     "aprendizajes": {
+      "1": [
+       "Reconoce y aplica conceptos de conjunto y números hasta el 999.",
+       "Resuelve operación básicas de adición, sustracción hasta el 999 con agrupación y comprendiendo sus propiedades.",
+       "Identifica y aplica conceptos de geometría y figuras geométricas.",
+       "Identifica los términos de la adición y sustracción."
+      ],
+      "2": [
+       "Reconoce, lee, escribe, compara y ordena números naturales hasta 9.999, comprendiendo el valor posicional de las cifras.",
+       "Resuelve con precisión adiciones y sustracciones de números naturales hasta el 99.999.",
+       "Reconoce y clasifica figuras geométricas, mide superficies utilizando el centímetro cuadrado."
+      ],
+      "3": [
+       "Identifica y define los términos de la multiplicación: factores y producto.",
+       "Reconoce las tablas de multiplicar y sus productos desde la tabla del cero hasta la del 5.",
+       "Interpreta y comprende enunciados de problemas de multiplicación."
+      ],
+      "4": [
+       "Resuelve divisiones exacta e inexacta.",
+       "Reconoce y representa fracciones sencillas.",
+       "Identifica y lee la hora en el reloj.",
+       "Compara medidas de peso y situaciones sencillas de probabilidad."
+      ]
+     }
+    },
+    {
+     "area": "CIENCIAS SOCIALES",
+     "ih": 3,
+     "aprendizajes": {
+      "1": [
+       "Interpreta y reconoce la importancia de los ríos, mares y océanos en la organización económica y social en la actualidad.",
+       "Identifica y detalla las características biogeográficas de su departamento, municipio, resguardo o sitio donde vive, con los procesos económicos que se llevan a cabo",
+       "Reconozco y describo las características físicas de las principales formas del paisaje."
+      ],
+      "2": [
+       "Participa en actividades que expresan valores culturales de su comunidad y de otras diferentes.",
+       "Identifica las tradiciones de su comunidad y las normas para una sana convivencia.",
+       "Reconoce los deberes y derechos que tiene en su colegio a través del manual de convivencia."
+      ],
+      "3": [
+       "Reconoce su municipio y su cultura.",
+       "Identifica la máxima autoridad del municipio.",
+       "Identifica los símbolos patrios del municipio",
+       "Reconoce la importancia de los distritos"
+      ],
+      "4": [
+       "Reconoce la comunidad y comunidad familiar.",
+       "Identifica y reconoce la convivencia familiar y las normas.",
+       "Analiza e identifica el origen de nuestras ciudades.",
+       "Identifica y reconoce situaciones de exclusión y discriminación en su entorno."
+      ]
+     }
+    },
+    {
+     "area": "CIENCIAS NATURALES",
+     "ih": 3,
+     "aprendizajes": {
+      "1": [
+       "Reconoce y nombra las partes de las plantas ( raíz, tallo, hoja, flor) y explica su función básica.",
+       "Identifica el proceso de la fotosíntesis de manera sencilla y comprende su importancia para la vida",
+       "Identifica los típico de alimentación de los animales ( herbívoros, carnívoros, omnívoros).",
+       "Clasifica los animales según su hábitat (terrestres, acuático, aéreo)."
+      ],
+      "2": [
+       "Reconoce las partes y el cuidado del cuerpo humano.",
+       "Identifica los órganos de los sentidos y sus funciones.",
+       "Comprende la importancia de una alimentación saludable",
+       "Clasifica los alimentos según sus beneficios."
+      ],
+      "3": [
+       "Conoce e identifica los estados físicos de la materia.",
+       "Reconoce cada elemento del ciclo del agua.",
+       "Identifica y reconoce las mezclas y sus tipos"
+      ],
+      "4": [
+       "Identifica el sistema solar y reconoce la tierra como nuestro hogar.",
+       "Reconoce los movimientos de rotación y traslación y sus efectos en el día y la noche."
+      ]
+     }
+    },
+    {
+     "area": "EDU. FISICA, RECREACION Y DEPORTES",
+     "ih": 1,
+     "aprendizajes": {
+      "1": [
+       "Identifica las partes del cuerpo.",
+       "Realiza posiciones básicas de calentamiento.",
+       "Realiza diferentes ejercicios de postura.",
+       "Reconoce que el equilibrio es vital en las actividades deportivas.",
+       "Desarrolla la coordinación, resistencia y equilibrio a través de la práctica de saltar la cuerda mejorando su ritmo corporal."
+      ],
+      "2": [
+       "Comprende la importancia del calentamiento para la práctica deportiva.",
+       "Fortalece sus capacidades físicas mediante actividades deportivas.",
+       "Participa en actividades de atletismo fortaleciendo su coordinación y agilidad."
+      ],
+      "3": [
+       "Demuestra coordinación en movimientos de rodar (hacia delante y hacia atrás).",
+       "Reacciona rápidamente a estímulos visuales y auditivos durante el juego."
+      ],
+      "4": [
+       "Identifica la electricidad, los circuitos eléctricos y el magnetismo, aplicando medidas de precaución.",
+       "Practica el deporte del baloncesto y se desempeña en circuitos con diferentes elementos.",
+       "Reconoce y disfruta la práctica de competencias entre compañeros."
+      ]
+     }
+    },
+    {
+     "area": "ARTISTICA",
+     "ih": 3,
+     "aprendizajes": {
+      "1": [
+       "Desarrolla y maneja la técnica de elaboración de origami, dibujos, pinturas, y utiliza la aguja con hilo para el tejido.",
+       "Desarrolla habilidades básicas en la flauta, fortaleciendo ritmo y coordinación.",
+       "Ejecuta pasos básicos del joropo con ritmo."
+      ],
+      "2": [
+       "Explora el uso del pincel y los colores para crear dibujos y pinturas, realizando diferentes trazos.",
+       "Interpreta melodías sencillas con la flauta siguiendo instrucciones y demostrando coordinación en su uso.",
+       "Ejecuta el baile de joropo demostrando coordinación, ritmo y expresión corporal."
+      ],
+      "3": [
+       "Reconoce y ejecuta los pasos básicos de la CHAMPETA, demostrando coordinación corporal, ritmo y expresión artística.",
+       "Interpreta canciones navideñas sencillas en flauta dulce.",
+       "Practica la técnica del dibujo y Colorado. Practica la creación de manualidades."
+      ],
+      "4": [
+       "Practica la técnica de acuarelas.",
+       "Interpreta canciones navideñas utilizando el lenguaje corporal.",
+       "Interpreta en la flauta canciones navideñas."
+      ]
+     }
+    },
+    {
+     "area": "INGLES",
+     "ih": 3,
+     "aprendizajes": {
+      "1": [
+       "Utiliza con naturalidad algunas frases y comandos en inglés.",
+       "Reconoce las partes de la cara en inglés.",
+       "Identifica algunas frutas y verduras en inglés.",
+       "Comprende y se comunica a través de conversaciones sencillas como saludos, despedidas en inglés)."
+      ],
+      "2": [
+       "Reconoce los tipos de transportes.",
+       "Reconoce el “ Wh” para completar preguntas.",
+       "Pronuncia y reconoce los números del 1 al 50.",
+       "Usa el verbo ser /estar en su forma afirmativa o negativa"
+      ],
+      "3": [
+       "Reconoce y pronuncia las preposiciones y los números del 1 al 50 en inglés.",
+       "Reconoce y memoriza algunos animales en inglés.",
+       "Participa activamente en juegos de palabras y rondas en inglés.",
+       "Comprende algunos comandos y frases en inglés y los utiliza en su entorno escolar."
+      ],
+      "4": [
+       "Reconoce los animales e identifica las partes de la casa en inglés.",
+       "Reconoce algunos adjetivos en inglés e identifica algunos Deportes en inglés."
+      ]
+     }
+    },
+    {
+     "area": "EDUCACION RELIGIOSA",
+     "ih": 1,
+     "aprendizajes": {
+      "1": [
+       "Comprende y reconoce los sacramentos como importantes para nuestras vidas.",
+       "Reconoce el amor de Dios , comprende su grandeza y la importancia de agradecerle."
+      ],
+      "2": [
+       "Reconoce que Dios nos enseña a vivir en comunidad compartiendo y ayudando.",
+       "Respeta a los demás valorando las diferencias y tratando bien a todos.",
+       "Resuelve conflictos con amor y diálogo."
+      ],
+      "3": [
+       "Reconoce la parábola qué enseña: Del amor de Dios hacia el prójimo “El Buenos samaritano”",
+       "Comprende y conoce el calor del respeto, amor y amistad"
+      ],
+      "4": [
+       "Reconoce que oramos por distintas razones: (gratitud, petición, agradecimiento, adoración) y expresa vivencias significativas relacionadas.",
+       "Identifica algunos valores que se expresan en diferentes relatos bíblicos, y los ejemplifica."
+      ]
+     }
+    },
+    {
+     "area": "ETICA E INTELIGENCIA EMOCIONAL",
+     "ih": 1,
+     "aprendizajes": {
+      "1": [
+       "Reconoce e identifica los sentimientos, gustos, destrezas, fortaleza y debilidades.",
+       "Identifica los estados de animo y aplica estrategias para regularlo",
+       "Identifica sus limitaciones y propone acciones para mejorar y fortalecer su desarrollo personal"
+      ],
+      "2": [
+       "Identifica que es un conflicto y reconoce sus tipos en situaciones cotidianas.",
+       "Reconoce y controla sus emociones e impulsos.",
+       "Resuelve los conflictos dialogando y siendo empático."
+      ],
+      "3": [
+       "Reconoce la importancia de las actividades positivas y negativas.",
+       "Representa practica normas de convivencia que se practican en casa y escuela.",
+       "Fortalece su autoestima, reconoce sus emociones y desarrolla habilidades para afrontar las dificultades."
+      ],
+      "4": [
+       "Identifica y aprende la importancia del compañerismo.",
+       "Reconoce y disfruta conocer el significado de amor propio.",
+       "Representa y practica el amor propio"
+      ]
+     }
+    },
+    {
+     "area": "INFORMÁTICA",
+     "ih": 2,
+     "aprendizajes": {
+      "1": [
+       "Identifica la computadora como una herramienta tecnológica, reconociendo sus partes básicas",
+       "Reconoce el programa PowerPoint como herramienta para crear presentaciones sencillas."
+      ],
+      "2": [
+       "Reconoce los medios de transporte más usados en la actualidad.",
+       "Identifica las diferencias entre un mundo con Internet y sin Internet.",
+       "Comprende el uso y la importancia de la inteligencia artificial"
+      ],
+      "3": [
+       "Identifica los pasos para cambiar el tamaño, el color y el tipo de letra en Word.",
+       "Identifica los iconos de Word Excel PowerPoint.",
+       "Reconoce los estilos de fuentes en Microsoft Word."
+      ],
+      "4": [
+       "Identifica el teclado y reconoce sus funciones principales.",
+       "Reconoce el mouse y sus funciones básicas.",
+       "Identifica las partes del computador mediante la elaboración de maquetas."
+      ]
+     }
+    },
+    {
+     "area": "LECTORES IDÓNEOS",
+     "ih": 1,
+     "aprendizajes": {
+      "1": [
+       "El estudiante comprende textos cortos, identificando ideas principales y respondiendo preguntas sencillas sobre lo leído."
+      ],
+      "2": [
+       "Lee textos con interés y comprende su idea principal"
+      ],
+      "3": [
+       "Fortalece la lectura y la comprensión de textos acordes a su nivel."
+      ],
+      "4": [
+       "Fortalece la comprensión lectora mediante la lectura de diversos textos, desarrollando el gusto por leer y enriqueciendo su vocabulario."
+      ]
+     }
+    }
+   ]
+  },
+  "3": {
+   "directorGrupo": "ARELYS ROJAS",
+   "areas": [
+    {
+     "area": "ESPAÑOL",
+     "ih": 4,
+     "aprendizajes": {
+      "1": [
+       "Identifica la raíz de las palabras, separa en sílabas y forma el Plural correctamente.",
+       "Reconoce y diferencia palabras, que suenan igual, se escriben igual, o son parecidas.",
+       "Identifica artículos y sustantivo, agrupa palabras en campos semánticos, y reconoce géneros literarios básicos"
+      ],
+      "2": [
+       "Reconoce la oración, sus complementos del sujeto y los complementos del predicado.",
+       "Reconoce los prefijos y sufijos de una palabra.",
+       "Compara las características de la leyenda y el mito.",
+       "Identifica los elementos de la comunicación.",
+       "Usa el adverbio correcto de acuerdo con su función en una oración."
+      ],
+      "3": [
+       "Comprende la importancia de los adverbios en las oraciones.",
+       "Reconoce que la coma separa elementos, el punto y coma conectan oraciones, los dos puntos introducen listas, explicaciones o citas directas.",
+       "Aprende que la lírica es un género literario que expresan emociones."
+      ],
+      "4": [
+       "Reconoce los subgéneros de la dramática y sus características.",
+       "Identifica y utiliza retahílas, trabalenguas y adivinanzas.",
+       "Reconoce textos instructivos, gentilicios, entrevistas y caricaturas."
+      ]
+     }
+    },
+    {
+     "area": "MATEMATICAS Y GEOMETRIA",
+     "ih": 4,
+     "aprendizajes": {
+      "1": [
+       "Resuelve y formula problemas cuya estrategia de solución requiere de las relaciones y propiedades de los números naturales y sus operaciones.",
+       "Reconoce e identifica el uso de las magnitudes y sus unidades de medida en situaciones aditivas y multiplicativas.",
+       "Realiza construcciones y diseños utilizando cuerpos y figuras geométricas."
+      ],
+      "2": [
+       "Identifica la multiplicación como adición de sumandos iguales",
+       "Aplica las propiedades de la multiplicación",
+       "Diferencia el doble, el triple, cuádruple y determina los múltiplos de un numero",
+       "Clasifica los cuadriláteros y los triángulos según sus lados vértices y ángulos."
+      ],
+      "3": [
+       "Resuelve problemas de división de números naturales.",
+       "Determina si un número es divisible por otro mediante la división.",
+       "Identifica y define los términos de la división: dividiendo, divisor, cociente, residuo.",
+       "Comprende el concepto de división exacta e inexacta.",
+       "Realiza divisiones de números naturales ´por una y dos cifras de forma precisa eficiente."
+      ],
+      "4": [
+       "Reconoce la fracción propia e impropia y la representa gráficamente.",
+       "Comprende el procedimiento para hallar una fracción equivalente.",
+       "Realiza amplificación y simplificación de fracciones sencillas."
+      ]
+     }
+    },
+    {
+     "area": "CIENCIAS SOCIALES",
+     "ih": 3,
+     "aprendizajes": {
+      "1": [
+       "Interpreta y reconoce la importancia de los ríos, mares y océanos en la organización económica y social en la actualidad.",
+       "Identifica y detalla las características biogeográficas de su departamento, municipio, resguardo o sitio donde vive, con los procesos económicos que se llevan a cabo",
+       "Reconozco y describo las características físicas de las principales formas del paisaje."
+      ],
+      "2": [
+       "Reconoce las funciones, los sistemas y los principales órganos del cuerpo humano.",
+       "Comprende la importancia de una alimentación saludable, la digestión y el cuidado de los sentidos.",
+       "Explica cómo los seres vivos responden a los estímulos y promueve hábitos de cuidado de la salud."
+      ],
+      "3": [
+       "Identifica los símbolos patrios de Colombia.",
+       "Conoce la historia de los pueblos nómada y sedentarios.",
+       "Conoce la historia de Colombia y sus periodos: Indígena, hispánico, de independencia y republicano."
+      ],
+      "4": [
+       "Reconoce la paz y la solución de conflictos en catedra.",
+       "Conoce el concepto de la democracia.",
+       "Realiza debates acerca de los orígenes de la democracia con sus compañeros de clases."
+      ]
+     }
+    },
+    {
+     "area": "CIENCIAS NATURALES",
+     "ih": 4,
+     "aprendizajes": {
+      "1": [
+       "Reconoce los cinco reinos de la naturaleza y sus características principales.",
+       "Comprende que las plantas producen su alimento y se clasifican según su medio",
+       "Clasifica los animales en vertebrados e invertebrados según su estructura.",
+       "Identifica los alimentos de los animales y comprende relaciones simples como cadenas o redes tróficas. ."
+      ],
+      "2": [
+       "Identifica una red trófica",
+       "Diferencia entre relación de interdependencia y relación interespecífica.",
+       "Conoce cadenas y redes alimenticias",
+       "Identifica los Fósiles como muestra de vida prehistórica."
+      ],
+      "3": [
+       "Identifica conceptos básicos sobre los tipos de energía.",
+       "Reconoce la función de los órganos de su cuerpo.",
+       "Comprende el significado y la diferencia que hay entre fuerza y movimiento."
+      ],
+      "4": [
+       "Reconoce el movimiento, la fuerza y la energía en situaciones cotidianas.",
+       "Identifica la materia, sus estados, propiedades y métodos de separación de mezclas.",
+       "Comprende la luz, el sonido y reconoce los componentes del sistema solar."
+      ]
+     }
+    },
+    {
+     "area": "EDU. FISICA, RECREACION Y DEPORTES",
+     "ih": 2,
+     "aprendizajes": {
+      "1": [
+       "Realiza posiciones básicas de calentamiento",
+       "Realiza diferentes ejercicios de postura",
+       "Reconoce que el equilibrio es vital en las actividades deportivas.",
+       "Reconoce las partes del cuerpo",
+       "Reconocen la importancia de realizar actividad física."
+      ],
+      "2": [
+       "Conoce la importancia del calentamiento antes de practicar deporte",
+       "Reconoce las pautas básicas para la práctica del atletismo en las pruebas de velocidad, lanzamiento y relevos."
+      ],
+      "3": [
+       "Demuestra precisión y control al practicar microfutbol.",
+       "Demuestra precisión y control al practicar baloncesto"
+      ],
+      "4": [
+       "Practica y se desempeña en circuitos con elementos.",
+       "Reconoce y disfruta la práctica de competencias entre compañeros."
+      ]
+     }
+    },
+    {
+     "area": "ARTISTICA",
+     "ih": 3,
+     "aprendizajes": {
+      "1": [
+       "Desarrolla y maneja la técnica de elaboración de origami, dibujos, pinturas, y utiliza la aguja con hilo para el tejido.",
+       "Reconoce y ejecuta las notas básicas en la flauta dulce con la posición correcta de los dedos.",
+       "Toca la canción Baby Shark en flauta siguiendo el ritmo y secuencia de notas.",
+       "Reconoce y pone en práctica los pasos básicos de joropo"
+      ],
+      "2": [
+       "Desarrolla su creatividad mediante el modelado con plastilina, explorando formas, tamaños y texturas, y utilizando adecuadamente los materiales para expresar sus ideas con orden y entusiasmo.",
+       "Ejecuta el baile del joropo demostrando coordinación, ritmo y expresión corporal, valorando su significado cultural.",
+       "Interpreta melodías sencillas con la flauta, siguiendo instrucciones y demostrando coordinación y sentido del ritmo."
+      ],
+      "3": [
+       "Practica la creación y apreciación de manualidades.",
+       "Disfruta cada creación artística.",
+       "Practica con entusiasmo y Alegría la música y bailes de la región CARIBEÑA.",
+       "Reconoce y ejecuta los pasos básicos de la CHAMPETA, demostrando coordinación corporal, ritmo y expresión artística.",
+       "Interpreta canciones navideñas sencillas en flauta dulce."
+      ],
+      "4": [
+       "Practica la creación de manualidades navideñas.",
+       "Reconoce y utiliza materiales en diferentes creaciones artísticas.",
+       "Interpreta canciones navideñas utilizando el lenguaje corporal.",
+       "Interpreta canciones navideñas en la flauta"
+      ]
+     }
+    },
+    {
+     "area": "INGLES",
+     "ih": 3,
+     "aprendizajes": {
+      "1": [
+       "Comprende y utiliza el verbo “to be” y “do/does” para formular preguntas y respuestas básicas en inglés.",
+       "Reconoce y usa fechas, conectores de secuencia y vocabulario básico en situaciones comunicativas."
+      ],
+      "2": [
+       "Reconoce vocabulario en inglés sobre partes del cuerpo y profesiones.",
+       "Diferencia los sustantivos contables e incontables (countable / uncountable).",
+       "Usa correctamente there is y there are para describir cantidades."
+      ],
+      "3": [
+       "Escribe y pronuncia en ingles los lugares más representativos de su ciudad.",
+       "Identifica y diferencia There is / There are y lo usa en diferentes oraciones.",
+       "Pronuncia e identifica los miembros de la familia en inglés.",
+       "Comprende algunos comandos y frases en inglés y los utiliza en su entorno escolar."
+      ],
+      "4": [
+       "Reconoce el presente progresivo lo utiliza en oraciones sencillas",
+       "Sigue instrucciones muy sencillas y con repeticiones relacionadas con actividades propuestas por el docente.",
+       "Comprende algunos comandos y frases en inglés y lo utiliza en su entorno escolar"
+      ]
+     }
+    },
+    {
+     "area": "EDUCACION RELIGIOSA",
+     "ih": 1,
+     "aprendizajes": {
+      "1": [
+       "Reconoce su nacimiento, vida, propósito y comprende sus enseñanzas a través de las parábolas."
+      ],
+      "2": [
+       "Reconoce la importancia de ser hijo de Dios y refleja este valor en sus acciones y relaciones con los demás",
+       "Respeta y convive armoniosamente con los demás, valorando las diferencias y resolviendo los conflictos mediante el diálogo, la escucha y el perdón"
+      ],
+      "3": [
+       "Conoce la parábola que enseñan: como debemos conducirnos para ser prudentes “la casa sobre la roca.",
+       "Comprende y conoce el valor del respeto, amor y amistad."
+      ],
+      "4": [
+       "Reconoce el amor de Dios y su importancia en la vida.",
+       "Valora la amistad como muestra de amor y respeto.",
+       "Comprende la enseñanza de la parábola del hijo pródigo"
+      ]
+     }
+    },
+    {
+     "area": "ETICA E INTELIGENCIA EMOCIONAL",
+     "ih": 1,
+     "aprendizajes": {
+      "1": [
+       "Fortalece el reconocimiento de habilidades y limitaciones, promoviendo el respeto por las diferencias y la aceptación de sí mismo y de los demás.",
+       "Reconoce quien es, identifica su identidad personal y valora las características que lo hacen único, fortaleciendo su autoconocimiento y autoestima.",
+       "Reconoce sus emociones e identifica como se manifiestan en su cuerpo y aplica estrategias básicas para regularlas.",
+       "Desarrolla empatía, se comunica de manera asertiva, resuelve conflictos y trabaja en equipo"
+      ],
+      "2": [
+       "Comprende la importancia de valorar y respetar las diferencias entre niños y niñas, fortaleciendo el conocimiento de sí mismo, la autoestima y el respeto por los demás.",
+       "Identifica los conflictos en situaciones cotidianas, controla sus emociones y los resuelve mediante el diálogo, la escucha y la empatía"
+      ],
+      "3": [
+       "Identifica diferentes normas de convivencia para padres de familia.",
+       "Realiza e identifica las normas de convivencias en la escuela.",
+       "Fortalece su autoestima, reconoce sus emociones y desarrolla habilidades para afrontar las dificultades."
+      ],
+      "4": [
+       "Comprende el concepto de justicia y normas.",
+       "Analiza y socializa en clases los tipos de justicia.",
+       "Identifica valores, ética, moral y justicia."
+      ]
+     }
+    },
+    {
+     "area": "INFORMÁTICA",
+     "ih": 2,
+     "aprendizajes": {
+      "1": [
+       "Identificar diferentes artefactos y sus instalaciones en el entorno cotidiano.",
+       "Reconocer la función de los artefactos en la vida diaria.",
+       "Usar de manera segura algunos artefactos básicos según su instalación."
+      ],
+      "2": [
+       "Identifica la función de algunos artefactos tecnológicos de uso cotidiano en el hogar y la escuela",
+       "Reconoce el uso adecuado y seguro de los electrodomésticos con la orientación de un adulto",
+       "Valora la importancia de utilizar y cuidar correctamente los artefactos tecnológicos para facilitar las actividades diarias."
+      ],
+      "3": [
+       "Reconoce el icono de Excel.",
+       "Realiza con buena actitud las fórmulas de Excel en las hojas de cálculos.",
+       "Identifica el programa de Excel y sus fórmulas."
+      ],
+      "4": [
+       "Identifica diferentes artefactos didácticos y reconoce su utilidad en el aprendizaje y las actividades escolares.",
+       "Reconoce y aplica precauciones básicas para utilizar adecuadamente los artefactos tecnológicos, evitando accidentes y daños."
+      ]
+     }
+    },
+    {
+     "area": "LECTORES IDÓNEOS",
+     "ih": 1,
+     "aprendizajes": {
+      "1": [
+       "Reconoce características del texto narrativo (conceptos, estructura, etc.) por medio de la lectura y recreación de estos."
+      ],
+      "2": [
+       "Lee y comprende diferentes textos, mejorando la habilidad lectora cada día."
+      ],
+      "3": [
+       "Fortalece la lectura y la comprensión de textos acordes a su nivel."
+      ],
+      "4": [
+       "Fortalece la comprensión lectora mediante la lectura de diversos textos, desarrollando el gusto por leer y enriqueciendo su vocabulario."
+      ]
+     }
+    }
+   ]
+  },
+  "4": {
+   "directorGrupo": "DIANA MARCELA ORTIZ",
+   "areas": [
+    {
+     "area": "ESPAÑOL",
+     "ih": 3,
+     "aprendizajes": {
+      "1": [
+       "Identifica el lexema y diferencia palabras homógrafas y homófonas.",
+       "Clasifica palabras: agudas, graves y esdrújulas; reconoce diptongo, hiato y triptongo.",
+       "Identifica categorías gramaticales y el grupo nominal (sustantivo y artículo)."
+      ],
+      "2": [
+       "Utiliza sinónimos y antónimos para realizar descripciones.",
+       "Identifica los elementos de la narración, su estructura y la secuencia de los hechos narrativos.",
+       "Realiza textos descriptivos con claridad y coherencia."
+      ],
+      "3": [
+       "Identifica el sujeto, el predicado y las clases de oración en diferentes textos.",
+       "Reconoce las características de la lírica, la denotación, la connotación y el uso de las abreviaturas.",
+       "Elabora resúmenes, biografías, folletos, textos instructivos y esquemas de manera organizada."
+      ],
+      "4": [
+       "Identifica el sujeto y predicado en las oraciones y reconoce las clases de oración.",
+       "Diferencia la denotación y connotación y reconoce el género lírico.",
+       "Identifica las características del resumen, las abreviaturas, la biografía y el folleto."
+      ]
+     }
+    },
+    {
+     "area": "MATEMATICAS Y GEOMETRIA",
+     "ih": 4,
+     "aprendizajes": {
+      "1": [
+       "Diferencia los atributos medibles como capacidad, masa, volumen, etc. A partir de los procedimientos.",
+       "Describe y desarrolla estrategias para solucionar problemas matemáticos usando las propiedades de la adición y multiplicación.",
+       "construcciones y diseños utilizando cuerpos redondos y figuras geométricas, demostrando comprensión de sus características y aplicándolos de manera creativa en diferentes composiciones."
+      ],
+      "2": [
+       "Aplica la división en la solución de problemas abstractos y concretos.",
+       "Identifica los números compuestos de los primos.",
+       "Descompone un número compuesto en factores primos.",
+       "Clasifica correctamente las figuras planas distinguiéndolas por el número de sus lados y forma"
+      ],
+      "3": [
+       "Realiza división de 2 cifras y su comprobación.",
+       "Reconoce la mitad, tercera y cuarta de cada división.",
+       "Realiza divisiones exactas e inexactas.",
+       "Identifica y realiza operaciones combinadas."
+      ],
+      "4": [
+       "Reconoce los números decimales y su importancia en la vida cotidiana.",
+       "Compara y ubica los números decimales en la tabla de valor posicional y la recta numérica.",
+       "Comprende el procedimiento para hallar el porcentaje de un número.",
+       "Resuelve sumas y restas con números decimales."
+      ]
+     }
+    },
+    {
+     "area": "CIENCIAS SOCIALES",
+     "ih": 3,
+     "aprendizajes": {
+      "1": [
+       "Reconoce los límites geográficos de Colombia a partir de la cartografía.",
+       "Identifica y argumenta las actividades económicas del país y con los que se comparte frontera.",
+       "Identifica las transformaciones y aprovechamiento del suelo entre el espacio urbano y rural."
+      ],
+      "2": [
+       "Distingue las regiones naturales del mundo y menciona sus principales características.",
+       "Identifica las regiones geográficas de Colombia en un mapa y reconoce sus diferencias.",
+       "Nombra departamentos y capitales, y comprende cómo está organizado el territorio nacional."
+      ],
+      "3": [
+       "Aprende sobre la organización de las sociedades primitivas.",
+       "Identifica las diferentes culturas precolombinas.",
+       "Conoce la historia de los cuatro viajes de Cristóbal colon."
+      ],
+      "4": [
+       "Reconoce la paz y la solución de conflictos en catedra.",
+       "Conoce el concepto de la democracia.",
+       "Realiza debates acerca de los orígenes de la democracia con sus compañeros de clases."
+      ]
+     }
+    },
+    {
+     "area": "CIENCIAS NATURALES",
+     "ih": 3,
+     "aprendizajes": {
+      "1": [
+       "Reconoce la célula como unidad básica de los seres vivos y sus características principales.",
+       "Diferencia la célula animal y vegetal, identificando algunos de sus organelos.",
+       "Clasifica los seres vivos en unicelulares y pluricelulares según su organización."
+      ],
+      "2": [
+       "Reconoce los dominios y clasifica los principales reinos de los seres vivos.",
+       "Identifica las características y formas de reproducción de los reinos arqueobacteria, eubacteria, fungí y protista.",
+       "Diferencia la reproducción sexual y asexual en los reinos animal y plantea"
+      ],
+      "3": [
+       "Comprende la importancia de la nutrición celular en los seres vivos.",
+       "Identifica el proceso digestivo y la importancia de una alimentación balanceada.",
+       "Reconoce los ecosistemas y los niveles de organización ecológica."
+      ],
+      "4": [
+       "Identifica la materia, sus características y propiedades como la masa y el volumen.",
+       "Reconoce las sustancias, mezclas y métodos de separación. Diferencia las formas de energía"
+      ]
+     }
+    },
+    {
+     "area": "EDU. FISICA, RECREACION Y DEPORTES",
+     "ih": 1,
+     "aprendizajes": {
+      "1": [
+       "Realiza posiciones básicas de calentamiento.",
+       "Realiza actividades de resistencia, fuerza, flexibilidad y velocidad.",
+       "Reconoce la importancia de la actividad física.",
+       "Reconoce la importancia de realizar calentamiento físico antes de practicar alguna actividad deportiva."
+      ],
+      "2": [
+       "Desarrolla actividades físicas en equipo, fortaleciendo la coordinación de sus movimientos, la resistencia física y el respeto por sus compañeros durante el juego."
+      ],
+      "3": [
+       "Practica los fundamentos básicos del voleibol, mejorando la coordinación y el control del balón",
+       "Reconoce y aplica las reglas básicas del voleibol durante los juegos.",
+       "Ejecuta saques, golpes de antebrazos y de dedos con disposición para aprender."
+      ],
+      "4": [
+       "Practica y se desempeña en circuitos con elementos.",
+       "Reconoce y disfruta la práctica de competencias entre compañeros."
+      ]
+     }
+    },
+    {
+     "area": "ARTISTICA",
+     "ih": 3,
+     "aprendizajes": {
+      "1": [
+       "Realiza distintos dibujos con la utilización de líneas y curvas",
+       "Reconoce y aplica la técnica del puntillismo.",
+       "Reconoce los elementos básicos como las notas, ritmo, melodía y armonía en la flauta.",
+       "Reconoce y pone en práctica los pasos básicos del joropo"
+      ],
+      "2": [
+       "Ejecuta el baile del joropo demostrando coordinación, ritmo y expresión corporal, valorando su significado cultural.",
+       "Experimenta con técnicas de pintura y acuarela para expresar sus ideas y emociones, fortaleciendo su capacidad de observación, imaginación",
+       "Interpreta melodías sencillas con la flauta, siguiendo instrucciones y demostrando coordinación y sentido del ritmo."
+      ],
+      "3": [
+       "Practica la creación y apreciación de manualidades.",
+       "Reconoce y ejecuta los pasos básicos de la CHAMPETA, demostrando coordinación corporal y ritmo.",
+       "Interpreta canciones navideñas sencillas en flauta dulce."
+      ],
+      "4": [
+       "Practica la creación de manualidades navideñas.",
+       "Reconoce y utiliza materiales en diferentes creaciones artísticas.",
+       "Interpreta canciones navideñas utilizando el lenguaje corporal.",
+       "Interpreta en la flauta canciones navideñas."
+      ]
+     }
+    },
+    {
+     "area": "INGLES",
+     "ih": 3,
+     "aprendizajes": {
+      "1": [
+       "Reconoce y utiliza el verbo “to be” en presente y pasado en oraciones básicas.",
+       "Comprende y emplea fechas, números cardinales y vocabulario básico en inglés en situaciones comunicativas."
+      ],
+      "2": [
+       "Reconoce el uso de do y does en oraciones afirmativas, negativas e interrogativas.",
+       "Construye preguntas y respuestas cortas en presente simple usando do y does",
+       "Aplica correctamente does con tercera persona (he, she, it) en el presente simple."
+      ],
+      "3": [
+       "Identifica los adjetivos posesivos y construye oraciones en ingles con ellos.",
+       "Utiliza los auxiliares DO /DOES en preguntas y frases negativas del presente simple.",
+       "Reconoce algunos saludos formales e informales en inglés."
+      ],
+      "4": [
+       "Identifica la hora en inglés y crea oraciones de las mismas.",
+       "Sigue instrucciones muy sencillas y con repeticiones relacionadas con actividades propuestas por el docente.",
+       "Comprende algunos comandos y frases en inglés y los utiliza en su entorno escolar."
+      ]
+     }
+    },
+    {
+     "area": "EDUCACION RELIGIOSA",
+     "ih": 1,
+     "aprendizajes": {
+      "1": [
+       "comprende la creación del mundo según la Biblia y reconoce a Dios como creador.",
+       "valora la naturaleza, comprende el propósito de la creación y promueve su cuidado"
+      ],
+      "2": [
+       "Reconoce el amor de Dios en la historia de la salvación.",
+       "Identifica Abraham, Moisés y David como ejemplos de fe.",
+       "Comprende que la Iglesia es la familia de Dios."
+      ],
+      "3": [
+       "Conoce la parábola que enseña cómo debemos conducirnos para ser prudentes “la casa sobre la roca”.",
+       "Comprende y conoce el valor del respeto, amor y amistad.",
+       "Identifica la diferencia entre amar y perdonar según la biblia."
+      ],
+      "4": [
+       "Reconoce que oramos por distintas razones: (gratitud, petición, agradecimiento, adoración) y expresa vivencias significativas relacionadas.",
+       "Identifica algunos valores que se expresan en diferentes relatos bíblicos, y los ejemplifica."
+      ]
+     }
+    },
+    {
+     "area": "ETICA Y VALORES",
+     "ih": 2,
+     "aprendizajes": {
+      "1": [
+       "Identifican su habilidades, debilidades, gustos y destrezas.",
+       "Reconoce la importancia de los valores.",
+       "Reconoce el valor que tiene como persona.",
+       "Reconoce la importancia de tener una buena autoestima."
+      ],
+      "2": [
+       "Reconoce, expresa y regula sus emociones de manera adecuada, fortaleciendo el autocontrol de sí mismo y la convivencia con los demás.",
+       "Demuestra actitudes de respeto, la tolerancia y la empatía en las diferentes actividades escolares, promoviendo una convivencia",
+       "Fortalece la práctica de valores como la responsabilidad, la honestidad y la solidaridad, evidenciándolos."
+      ],
+      "3": [
+       "Reconoce la importancia de la responsabilidad y el buen uso del tiempo para cumplir con sus deberes escolares y personales.",
+       "Practica la solidaridad mediante acciones de respeto, colaboración y ayuda hacia los demás."
+      ],
+      "4": [
+       "Reconoce que forma parte de la naturaleza.",
+       "Practica el cuidado y respeto por el medio ambiente.",
+       "Aplica normas de convivencia y respeto hacia los demás."
+      ]
+     }
+    },
+    {
+     "area": "INFORMÁTICA",
+     "ih": 2,
+     "aprendizajes": {
+      "1": [
+       "Explora el manejo de las partes del computador en la tecnología e informática.",
+       "Identifica las partes del hardware y sus funciones.",
+       "Utiliza y reconoce el software."
+      ],
+      "2": [
+       "Reconoce los principales cambios en la historia de la tecnología y cómo han facilitado la vida de las personas",
+       "Explica la importancia de la tecnología en las actividades cotidianas, valorando sus beneficios para la sociedad.",
+       "Compara máquinas antiguas y modernas, identificando sus diferencias y los avances tecnológicos que han tenido."
+      ],
+      "3": [
+       "Reconoce artefactos que funcionan con energía eléctrica y eólica.",
+       "Utiliza herramientas básicas de Word para desarrollar actividades."
+      ],
+      "4": [
+       "Reconoce los diferentes medios de telecomunicación y comprende su importancia para transmitir información a distancia.",
+       "Identifica los tipos de correspondencia y sus características como medios de comunicación escrita."
+      ]
+     }
+    },
+    {
+     "area": "LECTORES IDÓNEOS",
+     "ih": 1,
+     "aprendizajes": {
+      "1": [
+       "Produce textos literarios atendiendo a un género especifico."
+      ],
+      "2": [
+       "Lee y comprende diferentes textos, mejorando la habilidad lectora cada día."
+      ],
+      "3": [
+       "Fortalece la lectura y la comprensión de textos acordes a su nivel."
+      ],
+      "4": [
+       "Fortalece la comprensión lectora mediante la lectura de diversos textos, desarrollando el gusto por leer y enriqueciendo su vocabulario."
+      ]
+     }
+    }
+   ]
+  },
+  "5": {
+   "directorGrupo": "JHON GONZALEZ",
+   "areas": [
+    {
+     "area": "ESPAÑOL",
+     "ih": 3,
+     "aprendizajes": {
+      "1": [
+       "Identifica las palabras homófonas y homógrafas.",
+       "Identifica cada una de las clases de sustantivos en un texto.",
+       "Identifica cada una de las clases de sustantivo en un texto.",
+       "Comprende el uso de los diferentes antónimos en una oración.",
+       "Comprende la finalidad del artículo informativo y la prensa."
+      ],
+      "2": [
+       "Identifica las formas verbales y las categorías gramaticales.",
+       "Reconoce el diptongo, triptongo e hiato en las palabras.",
+       "Diferencia los elementos y características del género narrativo."
+      ],
+      "3": [
+       "Aprende que una carta es un medio de comunicación escrito",
+       "Reconoce que los conectores mejoran la fluidez del texto",
+       "Comprende que los textos argumentativos tienen como objeto persuadir al lector o defender una opinión"
+      ],
+      "4": [
+       "Elabora caricaturas que integran texto e imagen de forma coherente, demostrando comprensión del mensaje y dominio de elementos expresivos.",
+       "Realiza exposiciones orales y aprende sus partes."
+      ]
+     }
+    },
+    {
+     "area": "MATEMATICAS Y GEOMETRIA",
+     "ih": 4,
+     "aprendizajes": {
+      "1": [
+       "Clasifica, representa y describe clases de conjuntos.",
+       "Describe y desarrolla estrategias para solucionar problemas matemáticos usando las propiedades de la adición y multiplicación.",
+       "Diferencia los atributos medibles como capacidad, masa, volumen, etc. A partir de los procedimientos.",
+       "Realiza construcciones y diseños utilizando cuerpos y figuras geométricas"
+      ],
+      "2": [
+       "Reconoce los elementos y representa gráficamente diferentes tipos de fracciones.",
+       "Identifica la diferencia entre fracciones homogéneas y heterogéneas.",
+       "Aplica la jerarquía de las operaciones en la resolución de problemas.",
+       "Aplica los conceptos de transformación rígida en el cambio de posición de un cuerpo geométrico"
+      ],
+      "3": [
+       "Identifica y representa números decimales en diferentes contextos",
+       "Interpreta y resuelve problemas de la vida real que involucren números decimales",
+       "Comprende el concepto de décima, centésima, milésima en matemáticas",
+       "Realiza sumas y restas de números decimales, así como mutilaciones y divisiones"
+      ],
+      "4": [
+       "Reconoce los números decimales y su importancia en la vida cotidiana.",
+       "Resuelve sumas, restas y multiplicación con números decimales.",
+       "Reduce y amplía figuras simples en el plano euclidiano.",
+       "Determina si dos figuras simples son semejantes o congruentes."
+      ]
+     }
+    },
+    {
+     "area": "CIENCIAS SOCIALES",
+     "ih": 2,
+     "aprendizajes": {
+      "1": [
+       "Reconoce y describe las principales civilizaciones que habitaron América y las comunidades indígenas que existen en Colombia.",
+       "Identifica y valora la diversidad étnica y cultural de Colombia, incluyendo los grupos afrocolombianos y sus aportes.",
+       "Explica los problemas ambientales que afectan al país y propone acciones sencillas para su cuidado.",
+       "Ubica en el mapa las fronteras de Colombia y reconoce los países vecinos según los tratados limítrofes."
+      ],
+      "2": [
+       "Diferencia entre el centralismo y el federalismo en la historia política de Colombia.",
+       "Reconoce causas de la disolución de la Gran Colombia y el surgimiento de partidos políticos.",
+       "Identifica hechos históricos como la Guerra de los Mil Días y la separación de Panamá."
+      ],
+      "3": [
+       "Conoce las causas como surgió al frente nacional en Colombia",
+       "Conoce sobre la guerra de los mil días",
+       "Identifica causas del narcotráfico y grupos armados",
+       "Aprende sobre los gobiernos del siglo XXI."
+      ],
+      "4": [
+       "Analiza las causas y consecuencias de las independencias y sus aportes a los derechos ciudadanos.",
+       "Explica la organización del Estado colombiano y su importancia democrática."
+      ]
+     }
+    },
+    {
+     "area": "CIENCIAS NATURALES",
+     "ih": 3,
+     "aprendizajes": {
+      "1": [
+       "Realiza trabajos de las células y sus partes.",
+       "Comprende la clasificación de los seres vivos.",
+       "Reconoce la importancia de las plantas y sus partes"
+      ],
+      "2": [
+       "Comprende la organización y el funcionamiento del cuerpo humano.",
+       "Identifica las funciones de la sangre.",
+       "Relaciona los órganos de los sentidos con sus funciones.",
+       "Explica el proceso de la fecundación humana."
+      ],
+      "3": [
+       "Reconoce e identifica los elementos del clima y las diversidades que existen",
+       "Comprende la importancia de los ecosistemas",
+       "Reconoce la adaptación de los seres vivos en este planeta"
+      ],
+      "4": [
+       "Explica la materia y sus características.",
+       "Reconoce las mezclas y su separación.",
+       "Comprende la constitución del sistema solar."
+      ]
+     }
+    },
+    {
+     "area": "EDU. FISICA, RECREACION Y DEPORTES",
+     "ih": 1,
+     "aprendizajes": {
+      "1": [
+       "Realiza posiciones básicas de calentamiento.",
+       "Realiza actividades de resistencia, fuerza, flexibilidad y velocidad.",
+       "Reconoce la importancia de la actividad física.",
+       "Reconoce la importancia de realizar calentamiento físico antes de practicar alguna actividad deportiva"
+      ],
+      "2": [
+       "Potencia sus capacidades físicas mediante ejercicios coordinados.",
+       "Fortalece la coordinación y el ritmo mediante actividades físicas."
+      ],
+      "3": [
+       "Demuestra precisión y control al practicar microfútbol y futbol",
+       "Mantiene una técnica adecuada de carrera (postura, movimiento de brazos y piernas"
+      ],
+      "4": [
+       "Practica el deporte del voleibol.",
+       "Reconoce y disfruta la práctica de competencias entre compañeros."
+      ]
+     }
+    },
+    {
+     "area": "ARTISTICA",
+     "ih": 3,
+     "aprendizajes": {
+      "1": [
+       "Realiza distintos dibujos con la utilización de líneas y curvas",
+       "Reconoce y aplica la técnica del puntillismo.",
+       "Reconoce los elementos básicos como las notas, ritmo, melodía y armonía en la flauta.",
+       "Reconoce y pone en práctica los pasos básicos de joropo"
+      ],
+      "2": [
+       "Expresa su creatividad mediante técnicas de pintura.",
+       "Interpreta \"Los Pollitos\" con la flauta, siguiendo el ritmo.",
+       "Ejecuta el baile del joropo con coordinación y expresión corporal."
+      ],
+      "3": [
+       "Practica la creación y apreciación de manualidades",
+       "Practica con entusiasmo y Alegría la música y bailes de la región CARIBEÑA.",
+       "Reconoce y ejecuta los pasos básicos de la CHAMPETA, demostrando coordinación corporal, ritmo y expresión artística.",
+       "Interpreta canciones navideñas sencillas en flauta dulce."
+      ],
+      "4": [
+       "Practica la creación de manualidades navideñas.",
+       "Reconoce y utiliza materiales en diferentes creaciones artísticas.",
+       "Practica canciones navideñas en la flauta dulce."
+      ]
+     }
+    },
+    {
+     "area": "INGLÉS",
+     "ih": 3,
+     "aprendizajes": {
+      "1": [
+       "Utiliza con naturalidad algunos frases y comandos en inglés.",
+       "Realiza oraciones afirmativas, negativas e interrogativas usando el verbo To Be",
+       "Comprende y se comunica a través de conversaciones sencillas como saludos, despedidas y presentaciones en inglés)."
+      ],
+      "2": [
+       "Identifica el uso adecuado de los auxiliares Do y Does en oraciones del presente simple.",
+       "Reconoce y utiliza el presente simple en oraciones afirmativas, negativas e interrogativas.",
+       "Emplea frases y comandos básicos en inglés de manera adecuada."
+      ],
+      "3": [
+       "Utiliza los auxiliares DO /DOES en preguntas y frases negativas del presente simple y lo utiliza en diferentes oraciones cotidianas.",
+       "Escribe y pronuncia en ingles los lugares más representativos de su ciudad y los alimentos que más les gusta en inglés.",
+       "Usa adecuadamente estructuras y patrones gramaticales en creaciones de textos.",
+       "Sigue instrucciones muy sencillas y con repeticiones relacionadas con actividades propuestas por el docente.",
+       "Comprende algunos comandos y frases en inglés y los utiliza en su entorno escolar."
+      ],
+      "4": [
+       "Identifica la hora en inglés y crea oraciones con ella.",
+       "Sigue instrucciones muy sencillas y con repeticiones relacionadas con actividades propuestas por el docente.",
+       "Comprende algunos comandos y frases en inglés y los utiliza en su entorno escolar."
+      ]
+     }
+    },
+    {
+     "area": "EDUCACION RELIGIOSA",
+     "ih": 1,
+     "aprendizajes": {
+      "1": [
+       "Reconoce y narra con respeto y comprensión los momentos más importantes de la vida de Jesús.",
+       "Identifica y practica valores cristianos como el respeto, la honestidad, la solidaridad y el perdón en su vida diaria.",
+       "Comprende la importancia del amor de Dios como fundamento de la fe cristiana y lo expresa en sus palabras y acciones.",
+       "Participa activamente en reflexiones y actividades que promueven la vivencia del mensaje de Jesús en su entorno escolar y familiar."
+      ],
+      "2": [
+       "Comprende las enseñanzas de Jesús en la parábola del sembrador. Demuestra amor, respeto y solidaridad en la convivencia.",
+       "Valora la libertad y actúa con responsabilidad."
+      ],
+      "3": [
+       "Reconoce parábolas que enseñan: como debemos conducirnos para ser prudentes “la casa sobre la roca”",
+       "Comprende y conoce el valor del respeto, amor y amistad"
+      ],
+      "4": [
+       "Reconoce de forma sencilla cuál fue la misión de Jesús: enseñar amor y salvar a la humanidad.",
+       "Demuestra actitudes de respeto hacia sus padres, compañeros y personas a su alrededor."
+      ]
+     }
+    },
+    {
+     "area": "ETICA, VALORES E INTELIGENCIA EMOCIONAL",
+     "ih": 2,
+     "aprendizajes": {
+      "1": [
+       "Identifican su habilidades, debilidades, gustos y destrezas.",
+       "Reconoce la importancia de los valores.",
+       "Reconoce el valor que tiene como persona.",
+       "Reconoce la importancia de tener una buena autoestima"
+      ],
+      "2": [
+       "Reconoce el valor de su cuerpo y practica hábitos saludables. Respeta su cuerpo y el de los demás, estableciendo límites.",
+       "Rechaza el bullying y promueve el respeto en la convivencia."
+      ],
+      "3": [
+       "Reconoce los diferentes tipos de comportamiento",
+       "Identifica los modales que se enseñan desde el hogar",
+       "Fortalece su autoestima, reconoce sus emociones y desarrolla habilidades para afrontar las dificultades."
+      ],
+      "4": [
+       "Comprende el concepto de justicia y normas.",
+       "Identifica valores, ética, moral y justicia",
+       "Reconoce y pone en práctica sus deberes y derechos."
+      ]
+     }
+    },
+    {
+     "area": "INFORMÁTICA",
+     "ih": 2,
+     "aprendizajes": {
+      "1": [
+       "Identifica y describe correctamente las partes principales del computador, como el monitor, el teclado, el mouse y la CPU.",
+       "Utiliza adecuadamente el programa Paint para realizar dibujos, escribir textos y guardar sus trabajos.",
+       "Reconoce la función de cada dispositivo de entrada y salida del computador, explicando para qué sirve el mouse, el teclado y el monitor.",
+       "Realiza actividades básicas en el computador aplicando el uso correcto del teclado y el mouse en programas sencillos."
+      ],
+      "2": [
+       "Reconoce los cambios más importantes en la historia de la tecnología y su aporte al desarrollo de la humanidad. Comprende la importancia de la tecnología en las actividades diarias y sus beneficios para la sociedad.",
+       "Compara máquinas antiguas y modernas, identificando sus características y avances tecnológicos."
+      ],
+      "3": [
+       "Reconoce muy bien el icono de Excel.",
+       "Realiza con buena actitud las fórmulas de Excel en las hojas de cálculos.",
+       "Identifica muy bien el programa de Excel y sus fórmulas."
+      ],
+      "4": [
+       "Reconoce que la telecomunicación permite enviar información a distancia usando diferentes medios.",
+       "Identifica el uso básico de las redes sociales y la importancia de manejarlas con responsabilidad."
+      ]
+     }
+    },
+    {
+     "area": "LECTORES IDÓNEOS",
+     "ih": 1,
+     "aprendizajes": {
+      "1": [
+       "Práctica la lectura en voz alta usando correctamente los signos de puntuación."
+      ],
+      "2": [
+       "Lee y comprende diferentes textos, mejorando la habilidad lectora cada día"
+      ],
+      "3": [
+       "Fortalece la lectura y la comprensión de textos acordes a su nivel."
+      ],
+      "4": [
+       "Fortalece la comprensión lectora mediante la lectura de diversos textos, desarrollando el gusto por leer y enriqueciendo su vocabulario."
+      ]
+     }
+    }
+   ]
+  },
+  "6": {
+   "directorGrupo": "MARILIS KENICHE",
+   "areas": [
+    {
+     "area": "ESPAÑOL",
+     "ih": 3,
+     "aprendizajes": {
+      "1": [
+       "Identifica los géneros literarios y elementos básicos de los textos Narrativos.",
+       "Produce textos escritos con coherencia y adecuada estructura.",
+       "Se expresa con claridad de forma oral y escrita."
+      ],
+      "2": [
+       "Reconoce y comprende las características del género narrativo, identificando la estructura y los elementos propios de la novela y el mito.",
+       "Analiza textos narrativos, identificando ideas principales, personajes, ambientes, secuencia de hechos y el propósito comunicativo del autor.",
+       "Fortalece sus habilidades de comunicación oral mediante exposiciones claras y organizadas, expresando sus ideas con coherencia, seguridad y respeto por las opiniones de los demás."
+      ],
+      "3": [
+       "Identifica las características de la fábula y reconoce el uso del lenguaje literario en diferentes textos.",
+       "Reconoce las características, los autores y las obras representativas de la literatura colombiana."
+      ],
+      "4": [
+       "Reconoce las características de la literatura en verso.",
+       "Identifica los elementos y la estructura del poema.",
+       "Reconoce y utiliza figuras literarias en textos poéticos"
+      ]
+     }
+    },
+    {
+     "area": "MATEMATICAS Y GEOMETRIA",
+     "ih": 4,
+     "aprendizajes": {
+      "1": [
+       "Reconoce el sistema de numeración binario y lo pone en práctica en diferentes situaciones",
+       "Identifica y resuelve operaciones entré números enteros aplicando las propiedades.",
+       "reconoce los diferentes tipos de ángulos y determina la masa en distintos objetos."
+      ],
+      "2": [
+       "Identifica y relaciona múltiplos y divisores de números naturales, aplicándolos en la resolución de problemas.",
+       "Calcula y aplica el mcm y el mcd de números naturales para resolver situaciones problemáticas, utilizando diferentes procedimientos.",
+       "Reconoce y analiza rectas perpendiculares y las propiedades de polígonos, triángulos y cuadriláteros, aplicándolas en la resolución de situaciones geométricas."
+      ],
+      "3": [
+       "Comprende y aplica las propiedades de los números decimales en la resolución de operaciones básicas y situaciones de la vida cotidiana, demostrando precisión y razonamiento lógico.",
+       "Resuelve ejercicios y situaciones problema que involucran la potenciación de números decimales, aplicando correctamente sus propiedades y procedimientos de cálculo."
+      ],
+      "4": [
+       "Resuelve situaciones matemáticas aplicando correctamente la adición y sustracción de números enteros, teniendo en cuenta las reglas de los signos.",
+       "Aplica la multiplicación y división de números enteros en la solución de ejercicios y situaciones problema, utilizando adecuadamente las leyes de los signos."
+      ]
+     }
+    },
+    {
+     "area": "CIENCIAS SOCIALES",
+     "ih": 4,
+     "aprendizajes": {
+      "1": [
+       "Reconoce la importancia de la historia en Mesopotamia y Egipto.",
+       "Identifica los principales periodos y civilizaciones.",
+       "Describe la organización social, política y económica de Mesopotamia y Egipto."
+      ],
+      "2": [
+       "Identifica las principales características de las civilizaciones de China y la India, reconociendo sus aportes culturales, sociales, políticos y económicos a la historia de la humanidad.",
+       "Comprende los aspectos más relevantes de la historia de Grecia, reconociendo su organización, cultura y legado en el desarrollo de las civilizaciones occidentales.",
+       "Describe la historia y la organización de Roma, identificando su estructura política, social y cultural, así como su influencia en la construcción de la sociedad occidental."
+      ],
+      "3": [
+       "Identifica la población y la muestra en un estudio estadístico, utilizando el histograma de frecuencia y el diagrama circular, como instrumento de información.",
+       "Identifica las características sociales, culturales, económicas y políticas de las culturas antiguas de América y las civilizaciones de Mesoamérica.",
+       "Reconoce los aportes de las civilizaciones sudamericanas Chavín, Nazca y Moche, y las características de los antiguos habitantes de Colombia."
+      ],
+      "4": [
+       "Comprende las características de la Tierra como planeta azul.",
+       "Identifica la vegetación y los elementos del paisaje.",
+       "Explica la importancia del agua, los océanos y el clima."
+      ]
+     }
+    },
+    {
+     "area": "CIENCIAS NATURALES",
+     "ih": 4,
+     "aprendizajes": {
+      "1": [
+       "Comprende las características del universo y la Tierra, reconociendo su origen y composición.",
+       "Explica la célula como unidad básica de la vida y analiza teorías sobre el origen de la vida.",
+       "Describe la organización y funcionamiento celular, identificando los tejidos más comunes en los seres vivos."
+      ],
+      "2": [
+       "Reconoce dominios y reinos de los seres vivos y sus principales características.",
+       "Identifica las formas de alimentación de los seres vivos según sus necesidades y características.",
+       "Explica la importancia de la alimentación en los animales y el ser humano para el mantenimiento de la vida."
+      ],
+      "3": [
+       "Comprende el proceso de la respiración y su importancia en el ser humano, reconociendo su relación con la obtención de energía para los seres vivos.",
+       "Identifica los ecosistemas y sus tipos, reconociendo los seres vivos, los factores del entorno y la importancia de su conservación.",
+       "Reconoce la importancia de la química en la comprensión de los fenómenos naturales y los procesos que ocurren en los seres vivos."
+      ],
+      "4": [
+       "Reconoce la materia y sus propiedades en objetos de la vida cotidiana.",
+       "Identifica el movimiento y sus características en situaciones diarias.",
+       "Comprende los conceptos de trabajo, potencia y energía mediante ejemplos sencillos."
+      ]
+     }
+    },
+    {
+     "area": "EDU. FISICA, RECREACION Y DEPORTES",
+     "ih": 1,
+     "aprendizajes": {
+      "1": [
+       "Desarrolla habilidades básicas de carrera, velocidad y salto, mejorando su coordinación y rendimiento físico.",
+       "Ejecuta correctamente movimientos de salto de altura y lanzamiento de pelota, aplicando técnicas adecuadas.",
+       "Participa en juegos deportivos, fortaleciendo el trabajo en equipo, el respeto por las reglas y la actividad física."
+      ],
+      "2": [
+       "Desarrolla el equilibrio y la coordinación utilizando diferentes partes del cuerpo.",
+       "Participa en actividades rítmicas y de expresión corporal mediante el baile.",
+       "Manipula aros, pelotas y otros implementos para fortalecer sus habilidades motrices básicas."
+      ],
+      "3": [
+       "Participa en circuitos de ejercicios, desarrollando habilidades motrices, coordinación y equilibrio.",
+       "Realiza actividades de relevos, demostrando agilidad, trabajo en equipo y respeto por las reglas.",
+       "Practica el trote y las caminatas, fortaleciendo la resistencia física y promoviendo hábitos de vida saludable."
+      ],
+      "4": [
+       "Desarrolla habilidades motrices mediante circuitos de ejercicios con aros, conos y pelotas.",
+       "Mejora la coordinación, el equilibrio y la agilidad a través de actividades físicas.",
+       "Participa activamente en circuitos, demostrando disciplina, esfuerzo y trabajo en equipo."
+      ]
+     }
+    },
+    {
+     "area": "ARTISTICA",
+     "ih": 3,
+     "aprendizajes": {
+      "1": [
+       "Reconoce y pone en práctica los pasos básicos del joropo.",
+       "Ejecuta notas básicas en la flauta dulce.",
+       "Comprende la dimensión del color, la teoría aditiva y sustractiva reconociendo los colores primarios y secundarios."
+      ],
+      "2": [
+       "Reconoce y representa ideas mediante bocetos escultóricos.",
+       "Ejecuta el baile de joropo de mostrando coordinación, ritmo y expresión corporal, valorando su significado cultural.",
+       "Interpreta melodías sencillas con flauta, siguiendo instrucciones y demostrando coordinación y sentido del ritmo."
+      ],
+      "3": [
+       "Reconoce y ejecuta los pasos básicos de la CHAMPETA, demostrando coordinación corporal y ritmo.",
+       "Interpreta canciones navideñas sencillas en flauta dulce.",
+       "Moldea plastilina y utiliza alambres para formar letras, desarrollando la creatividad, la motricidad fina y la coordinación óculo-manual."
+      ],
+      "4": [
+       "Reconoce y utiliza materiales en diferentes creaciones artísticas.",
+       "Interpreta canciones navideñas utilizando el lenguaje corporal.",
+       "Interpreta en la flauta canciones navideñas."
+      ]
+     }
+    },
+    {
+     "area": "INGLÉS",
+     "ih": 3,
+     "aprendizajes": {
+      "1": [
+       "Comprende y sigue instrucciones sencillas relacionadas con las actividades del aula y la organización de la clase.",
+       "Intercambia información personal básica y se presenta a sí mismo y a otras personas mediante expresiones sencillas.",
+       "Escribe y deletrea palabras e información personal básica, como nombres, números telefónicos y códigos postales.",
+       "Comprende y utiliza expresiones y estructuras básicas para hablar de horarios y actividades de la semana.",
+       "Describe de manera sencilla lo que otra persona está haciendo y lo que lleva puesto, con apoyo de vocabulario y modelos."
+      ],
+      "2": [
+       "Comprende y utiliza vocabulario relacionado con las partes del cuerpo, los objetos y los espacios cercanos.",
+       "Describe personas, objetos y características básicas mediante sustantivos, pronombres y adjetivos sencillos.",
+       "Utiliza el verbo to be para expresar información sobre identidad, origen, nacionalidad y relaciones familiares.",
+       "Formula y responde preguntas sencillas de tipo Yes/No y Wh- para intercambiar información personal y familiar.",
+       "Comprende y emplea expresiones relacionadas con sentimientos, asignaturas, meses y estaciones del año."
+      ],
+      "3": [
+       "Comprende y comunica información sencilla sobre los miembros de su familia y las relaciones entre ellos.",
+       "Describe la apariencia y algunas características de personas utilizando vocabulario y estructuras básicas.",
+       "Identifica ocupaciones y profesiones e intercambia información sencilla relacionada con el trabajo.",
+       "Lee y completa formatos sencillos relacionados con información personal y ocupacional.",
+       "Compara personas y expresa habilidades o capacidades mediante estructuras básicas del inglés."
+      ],
+      "4": [
+       "Comprende y utiliza expresiones de tiempo para hablar de actividades cotidianas y rutinas.",
+       "Describe actividades diarias, escolares, laborales y de tiempo libre utilizando el presente simple.",
+       "Formula y responde preguntas Yes/No en presente simple para intercambiar información sobre rutinas.",
+       "Identifica y describe habitaciones de la casa y expresa relaciones de pertenencia mediante el caso posesivo.",
+       "Describe lugares y comunica la ubicación de objetos utilizando vocabulario y expresiones sencillas"
+      ]
+     }
+    },
+    {
+     "area": "EDUCACIÓN RELIGIOSA",
+     "ih": 1,
+     "aprendizajes": {
+      "1": [
+       "Identifica sus capacidades y limitaciones, fortaleciendo su autoestima y trabajando en su desarrollo personal.",
+       "Se relaciona de manera respetuosa con los demás, promoviendo la convivencia, la empatía y el trabajo en equipo."
+      ],
+      "2": [
+       "Reconoce la creación del ser humano como fundamento de su dignidad y valor.",
+       "Reflexiona sobre la capacidad de pensar, elegir entre el bien y el mal y actuar con responsabilidad."
+      ],
+      "3": [
+       "Reconoce la importancia de la gratitud, expresando agradecimiento a DIOS y a las personas que lo rodean.",
+       "Identifica los rasgos de personalidad de Jesús, como el amor, la humildad, la bondad y la solidaridad.",
+       "Practica las enseñanzas de Jesús mediante acciones de respeto, amor, ayuda y agradecimiento hacia los demás."
+      ],
+      "4": [
+       "Reconoce la importancia de amar y respetar al prójimo.",
+       "Identifica acciones que demuestran amor, solidaridad y respeto hacia los demás.",
+       "Comprende la importancia del perdón para vivir en armonía y paz."
+      ]
+     }
+    },
+    {
+     "area": "ETICA E INTELIGENCIA EMOCIONAL",
+     "ih": 2,
+     "aprendizajes": {
+      "1": [
+       "El estudiante fortalece su autoconocimiento, reconoce su historia personal y aplica.",
+       "Reconoce y regula sus emociones, se comunica de forma asertiva y toma decisiones que favorecen su bienestar emocional."
+      ],
+      "2": [
+       "Fortalece su autonomía y toma decisiones basadas en valores y principios.",
+       "Comprende que son las normas sociales su relación con loco deberes y derechos ciudadanos.",
+       "Valora la diversidad cultural de Colombia y la identidad de los grupos étnicos.",
+       "Promueve la inclusión y resuelve conflictos mediante el dialogo y los acuerdos."
+      ],
+      "3": [
+       "Desarrolla habilidades emocionales para tomar decisiones responsables y fortalecer sus relaciones.",
+       "Comprende la relación entre libertad, responsabilidad y respeto hacia los demás.",
+       "Reconoce la importancia de las normas para la convivencia y la resolución pacífica de conflictos."
+      ],
+      "4": [
+       "Reconoce sus derechos y deberes como ciudadano.",
+       "Identifica mecanismos de participación y defensa de los derechos.",
+       "Practica el diálogo y la resolución pacífica de conflictos."
+      ]
+     }
+    },
+    {
+     "area": "INFORMÁTICA",
+     "ih": 2,
+     "aprendizajes": {
+      "1": [
+       "Identificar qué es PowerPoint y su función en la creación de presentaciones digitales.",
+       "Utiliza las herramientas básicas de PowerPoint para elaborar diapositivas claras y organizadas.",
+       "Aplicar PowerPoint como apoyo para expresar y argumentar ideas de manera efectiva."
+      ],
+      "2": [
+       "Utiliza el computador e internet para buscar, seleccionar y almacenar información de forma responsable mediante navegadores y enciclopedias digitales.",
+       "Organiza información en hojas de cálculo de Microsoft Excel, creando bases de datos sencillas con orden y precisión.",
+       "Aplica las principales herramientas y funciones básicas de Excel para registrar, clasificar y realizar cálculos simples con datos."
+      ],
+      "3": [
+       "Identifica las herramientas básicas de Microsoft Word.",
+       "Elabora documentos aplicando herramientas de formato.",
+       "Reconoce la estructura y utilidad de las fichas técnicas."
+      ],
+      "4": [
+       "Identifica los pasos necesarios para organizar datos y elaborar gráficos que permitan representar información de manera clara y ordenada.",
+       "Reconoce los diferentes tipos de gráficos y sus características, comprendiendo su utilidad para representar datos."
+      ]
+     }
+    },
+    {
+     "area": "LECTORES IDÓNEOS",
+     "ih": 1,
+     "aprendizajes": {
+      "1": [
+       "Lee de manera comprensiva capítulos de un libro, identificando ideas principales y detalles importantes."
+      ],
+      "2": [
+       "Fortalece las habilidades de lectura, análisis y expresión de ideas.",
+       "Participa activamente en actividades de lectura, desarrollando pensamiento crítico y comunicativo."
+      ],
+      "3": [
+       "Fortalece la lectura y la comprensión de textos acordes a su nivel."
+      ],
+      "4": [
+       "Fortalece la comprensión lectora mediante la lectura de diversos textos, desarrollando el gusto por leer y enriqueciendo su vocabulario.",
+       "•Reconoce y aplica conceptos básicos de emprendimiento, administración, creatividad, innovación, publicidad y estrategias de ventas en el desarrollo de ideas de negocio."
+      ]
+     }
+    },
+    {
+     "area": "EMPRENDIMIENTO EMPRESARIAL",
+     "ih": 2,
+     "aprendizajes": {
+      "1": [
+       "Entiende el concepto de Emprendimiento Empresarial e Idea de Negocio.",
+       "Identifica cuales son las habilidades de un emprendedor."
+      ],
+      "2": [
+       "Reconoce y aplica estrategias básicas de ventas, como el conocimiento del producto, la comunicación con seguridad, la buena presentación personal, el uso de las redes sociales y la atención al cliente, para promover un producto o servicio de manera efectiva.",
+       "Identifica la importancia de administrar adecuadamente los recursos económicos de un emprendimiento, diferenciando ingresos, gastos, ahorro e inversión para favorecer la sostenibilidad y el crecimiento de la empresa."
+      ],
+      "3": [
+       "Comprende la estructura básica de una empresa: Producto, servicio, clientes, tipos de empresa.",
+       "Propone ideas de negocio y desarrolla actividades prácticas"
+      ],
+      "4": []
+     }
+    }
+   ]
+  },
+  "7": {
+   "directorGrupo": "MARILIS KENICHE",
+   "areas": [
+    {
+     "area": "ESPAÑOL",
+     "ih": 3,
+     "aprendizajes": {
+      "1": [
+       "Reconoce que es la literatura y sus principales características.",
+       "Comprende y analiza textos literarios identificando ideas principales.",
+       "Produce textos coherentes expresando ideas y opiniones con claridad."
+      ],
+      "2": [
+       "Identifica las características de la literatura en verso, reconociendo sus elementos y recursos expresivos en diferentes composiciones literarias.",
+       "Reconoce la estructura de la narración e identifica el papel y los tipos de narrador en la comprensión e interpretación de textos narrativos.",
+       "Comprende la función de los medios de comunicación y la comunicación visual, reconociendo su propósito, lenguaje e influencia en la transmisión de información, y su impacto en diferentes contextos comunicativos."
+      ],
+      "3": [
+       "Comprende las características y la estructura del cuento y otros textos narrativos, e identifica las diferencias entre la noticia y la crónica.",
+       "Reconoce las características de la literatura precolombina y comprende la intención comunicativa y la estructura de los textos informativos."
+      ],
+      "4": [
+       "Comprende las características y elementos de la novela.",
+       "Identifica los tipos y autores representativos de la novela.",
+       "Explica la importancia y características de la radio"
+      ]
+     }
+    },
+    {
+     "area": "MATEMATICAS Y GEOMETRIA",
+     "ih": 4,
+     "aprendizajes": {
+      "1": [
+       "Comprende las operaciones que se pueden realizar en forma de comprar y vender, con ayuda del conjunto de los números enteros y racionales.",
+       "Identifica y resuelve operaciones entré números enteros aplicando las propiedades.",
+       "Reconoce y clasifica los cuerpos redondos y polígonos a partir de sus elementos y propiedades."
+      ],
+      "2": [
+       "Identifica, interpreta y aplica números ordinales y sus propiedades en distintos contextos, estableciendo relaciones de orden y secuencia.",
+       "Reconoce, representa y opera fracciones como números racionales, aplicándolas en la resolución de situaciones matemáticas.",
+       "Reconoce, utiliza y relaciona las unidades básicas de longitud, área, superficie y volumen, aplicándolas en la medición y resolución de situaciones del entorno."
+      ],
+      "3": [
+       "Soluciona ecuaciones con números enteros mediante la aplicación de las propiedades de la igualdad y los procedimientos adecuados para hallar el valor de la incógnita.",
+       "Aplica las propiedades de la igualdad y las operaciones básicas de ecuaciones con números racionales para encontrar el valor de la incógnita y solucionar situaciones."
+      ],
+      "4": [
+       "Comprende y aplica las razones y proporciones para establecer relaciones entre cantidades, resolver ejercicios y solucionar situaciones problema de la vida cotidiana.",
+       "Identifica y utiliza las propiedades de las proporciones, aplicándolas correctamente en la resolución de ejercicios, el despeje de incógnitas y la comprobación de igualdades.",
+       "Identifica, representa y clasifica conjuntos y sus diferentes clases (unitario, vacío, finito e infinito, unión, intersección y completamente entre conjuntos), aplicando sus conceptos y propiedades en la solución de ejercicios matemáticos y situaciones del entorno."
+      ]
+     }
+    },
+    {
+     "area": "CIENCIAS SOCIALES",
+     "ih": 4,
+     "aprendizajes": {
+      "1": [
+       "Identifica las características del feudalismo y la organización de la sociedad en la edad media.",
+       "Reconoce la importancia de la iglesia y el poder político en la edad media.",
+       "Describe el origen, expansión y características principales de Islam."
+      ],
+      "2": [
+       "Comprende las transformaciones ocurridas entre la Edad Media y el Renacimiento, reconociendo los cambios políticos, sociales, culturales y científicos que marcaron el inicio de la Edad Moderna.",
+       "Demuestra comprensión de las causas y consecuencias de la expansión europea y la colonización de América, relacionando estos procesos con la transformación de las sociedades americanas.",
+       "Reconoce los cambios económicos posteriores a la Independencia, comprendiendo su impacto en el desarrollo de las nuevas naciones."
+      ],
+      "3": [
+       "Identifica la población y la muestra en un estudio estadístico, utilizando el histograma de frecuencia y el diagrama circular, como instrumento de información.",
+       "Analiza la organización social y política de la Nueva Granada durante la Colonia y explica la influencia de las reformas borbónicas.",
+       "Reconoce la ubicación y las características geográficas de las regiones naturales de Colombia, valorando su diversidad cultural y ambiental."
+      ],
+      "4": [
+       "Comprende la evolución de la población a través de la historia.",
+       "Identifica los factores demográficos y el crecimiento poblacional."
+      ]
+     }
+    },
+    {
+     "area": "CIENCIAS NATURALES",
+     "ih": 4,
+     "aprendizajes": {
+      "1": [
+       "Comprende el proceso de la circulación en los seres vivos, diferenciando la circulación en animales y en el ser humano.",
+       "Explica la función de la osmorregulación y la excreción, reconociendo su importancia para el equilibrio del organismo.",
+       "Describe los sistemas excretores en animales y en el ser humano, identificando sus órganos y funciones principales."
+      ],
+      "2": [
+       "Reconoce la estructura y función del sistema excretor en el ser humano.",
+       "Identifica los principales componentes y funciones del sistema óseo.",
+       "Explica la función del sistema muscular y su relación con el movimiento y el sistema óseo."
+      ],
+      "3": [
+       "Reconoce las interacciones entre los seres vivos, identificando las relaciones que establecen dentro de los ecosistemas.",
+       "Comprende el flujo de energía y nutrientes en los ecosistemas, identificando los componentes bióticos y abióticos y las causas de sus alteraciones.",
+       "Identifica la composición de la materia, reconociendo sus componentes y su importancia en el entorno natural."
+      ],
+      "4": [
+       "Explica las causas y consecuencias de la transformación del paisaje",
+       "Identifica los elementos químicos mediante sus nombres, abreviaturas y números atómicos.",
+       "Reconoce el significado de los símbolos químicos y el uso de letras mayúsculas y minúsculas.",
+       "Comprende cómo se organizan los elementos químicos en la tabla periódica según su número atómico."
+      ]
+     }
+    },
+    {
+     "area": "EDU. FISICA, RECREACION Y DEPORTES",
+     "ih": 1,
+     "aprendizajes": {
+      "1": [
+       "Desarrolla habilidades básicas de carrera, velocidad y salto, mejorando su coordinación y rendimiento físico.",
+       "Participa en juegos deportivos, fortaleciendo el trabajo en equipo, el respeto por las reglas y la actividad física."
+      ],
+      "2": [
+       "Desarrolla el equilibrio y la coordinación utilizando diferentes partes del cuerpo.",
+       "Participa en actividades rítmicas y de expresión corporal mediante el baile.",
+       "Manipula aros, pelotas y otros implementos para fortalecer sus habilidades motrices básicas."
+      ],
+      "3": [
+       "Participa en circuitos de ejercicios, desarrollando habilidades motrices, coordinación y equilibrio.",
+       "Realiza actividades de relevos, demostrando agilidad, trabajo en equipo y respeto por las reglas.",
+       "Practica el trote y las caminatas, fortaleciendo la resistencia física y promoviendo hábitos de vida saludable."
+      ],
+      "4": [
+       "Desarrolla habilidades motrices mediante circuitos de ejercicios con aros, conos y pelotas.",
+       "Mejora la coordinación, el equilibrio y la agilidad a través de actividades físicas.",
+       "Participa activamente en circuitos, demostrando disciplina, esfuerzo y trabajo en equipo."
+      ]
+     }
+    },
+    {
+     "area": "ARTISTICAS",
+     "ih": 3,
+     "aprendizajes": {
+      "1": [
+       "Reconoce y pone en práctica los pasos básicos del joropo.",
+       "Reconoce y ejecuta notas básicas en la flauta dulce",
+       "Comprende la dimensión del color, la teoría aditiva y sustractiva, y reconoce los colores primarios, secundarios y el círculo cromático."
+      ],
+      "2": [
+       "Reconoce y representa ideas mediante bocetos escultóricos.",
+       "Ejecuta el baile de joropo de mostrando coordinación, ritmo y expresión corporal, valorando su significado cultural.",
+       "Interpreta melodías sencillas con flauta, siguiendo instrucciones y demostrando coordinación y sentido del ritmo."
+      ],
+      "3": [
+       "Reconoce y ejecuta los pasos básicos de la CHAMPETA, demostrando coordinación corporal, ritmo y expresión artística.",
+       "Interpreta canciones navideñas sencillas en flauta dulce."
+      ],
+      "4": [
+       "Reconoce y utiliza materiales en diferentes creaciones artísticas.",
+       "Interpreta canciones navideñas utilizando el lenguaje corporal.",
+       "Interpreta en la flauta canciones navideñas."
+      ]
+     }
+    },
+    {
+     "area": "INGLÉS",
+     "ih": 3,
+     "aprendizajes": {
+      "1": [
+       "Comprende y sigue instrucciones sencillas para realizar actividades y desplazarse en situaciones cotidianas.",
+       "Intercambia información sobre actividades de tiempo libre y el uso de la tecnología para comunicarse y entretenerse.",
+       "Describe la frecuencia con que realiza actividades y formula preguntas para obtener información específica.",
+       "Expresa habilidades y posibilidades utilizando can y can’t.",
+       "Describe acciones que ocurren en el momento mediante el presente continuo y preguntas WH-."
+      ],
+      "2": [
+       "Comprende y produce expresiones sencillas para comunicar planes e intenciones futuras.",
+       "Formula predicciones y promesas utilizando will y won’t en contextos cercanos.",
+       "Intercambia información sobre alimentos, bebidas, gustos y preferencias.",
+       "Clasifica sustantivos contables y no contables y utiliza cuantificadores en expresiones cotidianas.",
+       "Describe la existencia y disponibilidad de productos utilizando there is / there are y participa en intercambios comunicativos de compra."
+      ],
+      "3": [
+       "Comprende y utiliza vocabulario relacionado con medios de transporte y situaciones de desplazamiento.",
+       "Describe acciones y desplazamientos utilizando adverbios de modo, lugar y expresiones de propósito.",
+       "Utiliza pronombres sujeto y objeto para comunicar información sobre personas y relaciones.",
+       "Intercambia información sobre ubicaciones y situaciones pasadas utilizando was y were.",
+       "Relata acontecimientos y experiencias pasadas mediante verbos regulares en Simple Past y respuestas cortas."
+      ],
+      "4": [
+       "Comprende y utiliza verbos regulares e irregulares para referirse a acontecimientos pasados.",
+       "Describe hábitos, rutinas y estados que existían anteriormente utilizando used to.",
+       "Relata acontecimientos terminados en el pasado mediante el Simple Past.",
+       "Intercambia información sobre hechos y experiencias pasadas utilizando preguntas y respuestas sencillas.",
+       "Utiliza expresiones temporales como last y ago para ubicar acontecimientos en el pasado."
+      ]
+     }
+    },
+    {
+     "area": "EDUCACIÓN RELIGIOSA",
+     "ih": 1,
+     "aprendizajes": {
+      "1": [
+       "Identifica sus capacidades y limitaciones, fortaleciendo su autoestima y trabajando en su desarrollo personal.",
+       "Se relaciona de manera respetuosa con los demás, promoviendo la convivencia, la empatía y el trabajo en equipo."
+      ],
+      "2": [
+       "Reconoce la creación del ser humano como fundamento de su dignidad y valor.",
+       "Reflexiona sobre la capacidad de pensar, elegir entre el bien y el mal y actuar con responsabilidad.",
+       "Fortalece su autonomía y toma decisiones basadas en valores y principios."
+      ],
+      "3": [
+       "Reconoce la importancia de la gratitud, expresando agradecimiento a DIOS y a las personas que lo rodean.",
+       "Identifica los rasgos de personalidad de Jesús, como el amor, la humildad, la bondad y la solidaridad.",
+       "Practica las enseñanzas de Jesús mediante acciones de respeto, amor, ayuda y agradecimiento hacia los demás."
+      ],
+      "4": []
+     }
+    },
+    {
+     "area": "ETICA E INTELIGENCIA EMOCIONAL",
+     "ih": 2,
+     "aprendizajes": {
+      "1": [
+       "Identifica emociones, reconoce sus detonantes y aplica estrategias para regularlas y manejar el estrés.",
+       "Se comunica de forma asertiva, establece relaciones saludables, resuelve conflictos y toma decisiones responsables para su bienestar emocional."
+      ],
+      "2": [
+       "Comprende que son las normas sociales su relación con loco deberes y derechos ciudadanos.",
+       "Valora la diversidad cultural de Colombia y la identidad de los grupos étnicos.",
+       "Promueve la inclusión y resuelve conflictos mediante el dialogo y los acuerdos."
+      ],
+      "3": [
+       "Desarrolla habilidades emocionales para tomar decisiones responsables y fortalecer sus relaciones.",
+       "Reconoce la importancia de los hábitos y los buenos modales en la convivencia diaria.",
+       "Practica el respeto y la responsabilidad en las relaciones familiares y escolares."
+      ],
+      "4": [
+       "Comprende los conceptos de ética y moral y reconoce sus diferencias.",
+       "Identifica acciones correctas e incorrectas en situaciones de la vida cotidiana.",
+       "Practica valores como el respeto, la responsabilidad, la honestidad y la solidaridad en su convivencia diaria.",
+       "Reconoce la importancia de los derechos humanos y su aplicación en la sociedad.",
+       "Identifica los derechos fundamentales y los mecanismos de protección.",
+       "Aplica estrategias de diálogo y mediación para resolver conflictos pacíficamente."
+      ]
+     }
+    },
+    {
+     "area": "INFORMÁTICA",
+     "ih": 2,
+     "aprendizajes": {
+      "1": [
+       "Aplicar operaciones básicas en Microsoft Excel para resolver cálculos sencillos.",
+       "Organizar datos alfanuméricamente para mejorar la presentación y análisis de la información."
+      ],
+      "2": [
+       "Identifica los conceptos básicos de Internet y reconoce su importancia en la comunicación y el acceso a la información.",
+       "Reconoce los diferentes navegadores de Internet y utiliza sus funciones básicas para realizar búsquedas sencillas.",
+       "Explica las utilidades y la evolución de Internet, valorando su uso responsable y seguro en la vida cotidiana.",
+       "Utiliza el computador e internet para buscar, seleccionar y almacenar información de forma responsable mediante navegadores y enciclopedias digitales.",
+       "Organiza información en hojas de cálculo de Microsoft Excel, creando bases de datos sencillas con orden y precisión.",
+       "Aplica las principales herramientas y funciones básicas de Excel para registrar, clasificar y realizar cálculos simples con datos."
+      ],
+      "3": [
+       "Utiliza herramientas avanzadas de Microsoft Word.",
+       "Desarrolla prácticas en Word aplicando formatos y diseños.",
+       "Elabora fichas técnicas organizando información de manera clara."
+      ],
+      "4": [
+       "Aplica los pasos para elaborar gráficos a partir de conjuntos de datos, utilizando herramientas tecnológicas como Microsoft Excel.",
+       "Analiza diferentes tipos de gráficos, identificando sus características, usos y aplicaciones según la información que se desea representar."
+      ]
+     }
+    },
+    {
+     "area": "LECTORES IDÓNEOS",
+     "ih": 1,
+     "aprendizajes": {
+      "1": [
+       "Interpreta el mensaje de un libro, relacionándolo con valores y experiencias de la vida cotidiana."
+      ],
+      "2": [
+       ". Demuestra comprensión e interpretación de diferentes tipos de textos.",
+       "Fortalece las habilidades de lectura, análisis y expresión de ideas.",
+       "Participa activamente en actividades de lectura, desarrollando pensamiento crítico y comunicativo."
+      ],
+      "3": [
+       "Fortalece la lectura y la comprensión de textos acordes a su nivel."
+      ],
+      "4": [
+       "Fortalece la comprensión lectora mediante la lectura de diversos textos, desarrollando el gusto por leer y enriqueciendo su vocabulario",
+       "Reconoce y aplica conceptos básicos de emprendimiento, administración, creatividad, innovación, publicidad y estrategias de ventas en el desarrollo de ideas de negocio."
+      ]
+     }
+    },
+    {
+     "area": "EMPRENDIMIENTO EMPRESARIAL",
+     "ih": 2,
+     "aprendizajes": {
+      "1": [
+       "Entiende el concepto de Emprendimiento Empresarial e Idea de Negocio.",
+       "Identifica cuales son las habilidades de un emprendedor."
+      ],
+      "2": [
+       "Reconoce y aplica estrategias básicas de ventas, como el conocimiento del producto, la comunicación con seguridad, la buena presentación personal, el uso de las redes sociales y la atención al cliente, para promover un producto o servicio de manera efectiva.",
+       "Identifica la importancia de administrar adecuadamente los recursos económicos de un emprendimiento, diferenciando ingresos, gastos, ahorro e inversión para favorecer la sostenibilidad y el crecimiento de la empresa."
+      ],
+      "3": [
+       "Comprende la estructura básica de una empresa: Producto, servicio, clientes, tipos de empresa.",
+       "Propone ideas de negocio y desarrolla actividades prácticas"
+      ],
+      "4": []
+     }
+    }
+   ]
+  },
+  "8": {
+   "directorGrupo": "RITA INFANTE",
+   "areas": [
+    {
+     "area": "ESPAÑOL",
+     "ih": 3,
+     "aprendizajes": {
+      "1": [
+       "Reconoce y utiliza distintas formas de escritura (narrativa, descriptiva e informativa) para expresar ideas de manera clara según la intención comunicativa.",
+       "Identifica y diferencia los principales medios de comunicación (oral, escrito y digital), comprendiendo su función y uso en la vida cotidiana.",
+       "Aplica correctamente las reglas básicas de acentuación (agudas, graves y esdrújulas) para escribir palabras con tilde de manera adecuada."
+      ],
+      "2": [
+       "Interpreta y diferencia las características de los géneros literarios de la Colonia y la Independencia, identificando sus principales autores, obras y el contexto histórico en el que se desarrollaron.",
+       "Comprende las características del Modernismo en Colombia, reconociendo sus principales representantes, temas y recursos literarios presentes en diferentes textos.",
+       "Fortalece y desarrolla su comunicación oral expresando sus ideas en la participación en foros, reconociendo la importancia de los medios de comunicación y sustentando sus opiniones con respeto y sentido crítico."
+      ],
+      "3": [
+       "Reconoce las características de la literatura vanguardista, sus principales movimientos y su desarrollo en Hispanoamérica y Latinoamérica, identificando sus autores y obras representativas.",
+       "Comprende la estructura y la intención comunicativa de la crónica, la poesía vanguardista, la biografía y la autobiografía, y produce textos teniendo en cuenta sus características.",
+       "Valora la importancia de la literatura vanguardista y de los textos biográficos e informativos como medios de expresión, interpretación de la realidad y comunicación de ideas, experiencias y acontecimientos."
+      ],
+      "4": [
+       "Comprende las características de la literatura contemporánea.",
+       "Identifica los géneros y autores representativos de esta literatura.",
+       "Explica el origen, la importancia y los principales autores del Boom latinoamericano."
+      ]
+     }
+    },
+    {
+     "area": "MATEMATICAS Y GEOMETRIA",
+     "ih": 4,
+     "aprendizajes": {
+      "1": [
+       "Identificar los elementos de los conjuntos de números naturales, enteros, racionales, irracionales.",
+       "Realizar operaciones con los elementos de cada conjunto.",
+       "Ubicar los diferentes conjuntos en la recta numérica."
+      ],
+      "2": [
+       "Conoce las características y clasifica expresiones algebraicas.",
+       "Halla el valor numérico de una expresión algebraica y aplica las propiedades de la potenciación y la radicación.",
+       "Realiza operaciones aditivas y multiplicativas entre expresiones algebraicas."
+      ],
+      "3": [
+       "Identifica y desarrolla productos notables aplicando sus propiedades algebraicas.",
+       "Utiliza el triángulo de Pascal y los cocientes notables en la solución de ejercicios.",
+       "Identifica y caracteriza variables cualitativas según sus atributos."
+      ],
+      "4": [
+       "Aplica correctamente los casos de factorización por factor común y descomposición de factores.",
+       "Identifica y resuelve la factorización de binomios y trinomios.",
+       "Calcula áreas y volúmenes de cuerpos geométricos tridimensionales."
+      ]
+     }
+    },
+    {
+     "area": "CIENCIAS SOCIALES",
+     "ih": 4,
+     "aprendizajes": {
+      "1": [
+       "Reconoce las principales características de las revoluciones del siglo XVIII.",
+       "Identifica las causas, etapas y consecuencias de la Revolución Francesa.",
+       "Comprende los cambios tecnológicos, económicos y sociales que transformaron la producción y la vida de las personas de la Revolución Industrial."
+      ],
+      "2": [
+       "Valora y comprende el impacto de las principales revoluciones, identificando los cambios políticos, sociales y económicos que transformaron las sociedades durante los siglos XVIII y XIX.",
+       "Reconoce la organización del gobierno colonial y las clases sociales del siglo XIX, estableciendo relaciones entre su estructura y la forma en que influyeron en el desarrollo de las sociedades.",
+       "Interpreta el proceso de consolidación de los Estados Unidos durante el siglo XIX, comprendiendo los acontecimientos más relevantes y su influencia en el contexto histórico mundial."
+      ],
+      "3": [
+       "Analiza las características de la población colombiana en el siglo XIX, las migraciones internas, las condiciones geográficas del país y los procesos de colonización, incluida la colonización antioqueña.",
+       "Comprende las características del mundo colonial y explica las causas, los cambios y las consecuencias de la Regeneración en la historia de Colombia.",
+       "Relaciona los cambios sociales, económicos y políticos de Colombia durante el siglo XIX con la transformación del territorio, el crecimiento de la población y la construcción de la identidad nacional."
+      ],
+      "4": [
+       "Identifica los diferentes tipos de ecosistemas y sus características.",
+       "Comprende la importancia de los ecosistemas para la vida y el equilibrio natural.",
+       "Explica la relación entre las actividades humanas y la transformación del medio natural."
+      ]
+     }
+    },
+    {
+     "area": "CIENCIAS NATURALES",
+     "ih": 3,
+     "aprendizajes": {
+      "1": [
+       "Comprende el proceso de reproducción celular, identificando sus fases y su importancia en el crecimiento y la renovación de los seres vivos.",
+       "Reconoce los diferentes tipos de reproducción en plantas, animales y el ser humano, estableciendo semejanzas y diferencias entre ellos.",
+       "Aplica nociones básicas de genética mendeliana, comprendiendo la transmisión de características hereditarias de padres a hijos."
+      ],
+      "2": [
+       "Comprende la herencia genética y la transmisión de las características humanas.",
+       "Reconoce la organización de las células y los tejidos de los seres vivos.",
+       "Explica la estructura, función y clasificación del sistema nervioso."
+      ],
+      "3": [
+       "Comprende el funcionamiento del sistema endocrino y las defensas del cuerpo, reconociendo su importancia para el mantenimiento de la salud.",
+       "Explica los procesos de recepción y respuesta del organismo ante diferentes estímulos del entorno.",
+       "Reconoce las características de las poblaciones ecológicas y humanas, comprendiendo los factores que influyen en su crecimiento y desarrollo."
+      ],
+      "4": [
+       "Reconoce la organización de los elementos químicos en la tabla periódica.",
+       "Identifica los elementos químicos por su símbolo, nombre y número atómico.",
+       "Clasifica los elementos químicos en metales, no metales y gases nobles según sus características."
+      ]
+     }
+    },
+    {
+     "area": "EDU. FISICA, RECREACION Y DEPORTES",
+     "ih": 1,
+     "aprendizajes": {
+      "1": [
+       "Participa en la ejecución de pruebas grupales, demostrando trabajo en equipo, respeto por las normas y cooperación con sus compañeros.",
+       "Desarrolla cualidades físicas como fuerza, resistencia, velocidad y coordinación, mediante ejercicios y actividades con implementos como bastones."
+      ],
+      "2": [
+       "Ejecuta correctamente el rollo adelante y el rollo atrás, fortaleciendo el equilibrio y la coordinación corporal.",
+       "Desarrolla las habilidades básicas del voleibol mediante la práctica de sus fundamentos técnicos.",
+       "Participa en actividades de iniciación deportiva aplicando las normas básicas, el trabajo en equipo y el respeto por los compañeros."
+      ],
+      "3": [
+       "Participa en circuitos de ejercicios, desarrollando habilidades motrices, coordinación y equilibrio.",
+       "Realiza actividades de relevos, demostrando agilidad, trabajo en equipo y respeto por las reglas.",
+       "Practica el trote y las caminatas, fortaleciendo la resistencia física y promoviendo hábitos de vida saludable."
+      ],
+      "4": [
+       "Desarrolla habilidades motrices mediante circuitos de ejercicios con aros, conos y pelotas.",
+       "Mejora la coordinación, el equilibrio y la agilidad a través de actividades físicas.",
+       "Participa activamente en circuitos, demostrando disciplina, esfuerzo y trabajo en equipo."
+      ]
+     }
+    },
+    {
+     "area": "ARTISTICA",
+     "ih": 3,
+     "aprendizajes": {
+      "1": [
+       "Reconoce, analiza y aplica de manera intencionada los elementos morfológicos (punto, línea, plano y forma) y las dimensiones del color (tinte, saturación y valor).",
+       "Reconoce y pone en práctica los pasos básicos del joropo.",
+       "Reconoce y ejecuta las notas básicas en la flauta dulce."
+      ],
+      "2": [
+       "Reconoce y aplica las formas positivas y negativas en composiciones artísticas. Interpreta melodías sencillas con la flauta, siguiendo instrucciones y demostrando coordinación y sentido del ritmo.",
+       "Ejecuta el baile del joropo demostrando coordinación, ritmo y expresión corporal, valorando su significado cultural."
+      ],
+      "3": [
+       "Reconoce y ejecuta los pasos básicos de la CHAMPETA, demostrando coordinación corporal, ritmo y expresión artística.",
+       "Interpreta canciones navideñas sencillas en flauta dulce.",
+       "Desarrolla la creatividad y la motricidad fina mediante el moldeado de alambre y plastilina, y el doblado de papel."
+      ],
+      "4": [
+       "Reconoce y utiliza materiales en diferentes creaciones artísticas.",
+       "Interpreta canciones navideñas utilizando el lenguaje corporal.",
+       "Interpreta en la flauta canciones navideñas."
+      ]
+     }
+    },
+    {
+     "area": "INGLÉS",
+     "ih": 3,
+     "aprendizajes": {
+      "1": [
+       "Comprende y produce textos orales y escritos breves en los que describe acciones en progreso en el pasado, acontecimientos interrumpidos y situaciones simultáneas, utilizando el Past Continuous y su relación con el Past Simple.",
+       "Formula y responde preguntas sobre actividades que estaban ocurriendo en un momento determinado del pasado.",
+       "Organiza y comunica secuencias sencillas de acontecimientos utilizando expresiones temporales y vocabulario pertinente."
+      ],
+      "2": [
+       "Intercambia información oral y escrita sobre acciones pasadas, características de personas, objetos y medios de transporte, y condiciones del clima; utiliza Past Continuous, adjetivos comparativos y superlativos y la estructura as…as en contextos comunicativos sencillos.",
+       "Describe y compara elementos del entorno mediante vocabulario relacionado con prendas, accesorios, transporte y clima.",
+       "Reconoce usos frecuentes de verbos no continuos y mixtos en situaciones comunicativas."
+      ],
+      "3": [
+       "Comprende y produce intercambios orales y escritos sencillos acerca de experiencias personales, deportivas, educativas y laborales, utilizando el Present Perfect con ever y never, y diferenciándolo del Past Simple en contextos comunicativos.",
+       "Formula preguntas y respuestas sobre experiencias y logros personales con estructuras del Present Perfect.",
+       "Participa en entrevistas simuladas para comunicar información básica sobre estudios, habilidades e intereses."
+      ],
+      "4": [
+       "Intercambia información oral y escrita sobre hábitos y sus consecuencias, lugares de interés, hoteles, reservaciones, tareas del hogar y actividades de vacaciones; utiliza Zero Conditional, First Conditional y verbos modales para expresar relaciones de causa y efecto, posibilidades, preferencias y decisiones.",
+       "Formula predicciones y explica consecuencias posibles mediante estructuras condicionales.",
+       "Solicita y brinda información básica sobre alojamiento, reservaciones, destinos y actividades de vacaciones."
+      ]
+     }
+    },
+    {
+     "area": "EDUCACIÓN RELIGIOSA",
+     "ih": 1,
+     "aprendizajes": {
+      "1": [
+       "Reconoce al ser humano como un ser social, comprendiendo la importancia de la convivencia y el respeto en las relaciones con los demás.",
+       "Desarrolla el sentido de pertenencia, valorando su familia, institución educativa y comunidad como espacios de crecimiento personal y social."
+      ],
+      "2": [
+       "Reconoce el origen de la vida desde la perspectiva de la fe y los valores cristianos.",
+       "Expresa con claridad y respeto sus ideas y reflexiones sobre temas religiosos.",
+       "Valora la vida como un don de Dios y promueve actitudes de respeto hacia sí mismo, los demás y la creación."
+      ],
+      "3": [
+       "Reconoce los rasgos de la personalidad de Jesús, comprendiendo la importancia del amor, la humildad, el respeto y la solidaridad en la vida cotidiana.",
+       "Valora la gratitud como una actitud de vida, expresando agradecimiento a DIOS y a las personas que contribuyen a su bienestar."
+      ],
+      "4": [
+       "Comprende importancia de la convivencia basada en el respeto, la tolerancia y la solidaridad.",
+       "Reconoce los valores y las virtudes como cualidades que ayudan a ser mejores personas.",
+       "Identifica y practica normas y reglas que favorecen el respeto, el orden y la sana convivencia."
+      ]
+     }
+    },
+    {
+     "area": "ETICA E INTELIGENCIA EMOCIONAL",
+     "ih": 2,
+     "aprendizajes": {
+      "1": [
+       "Reconoce la importancia del otro valorando sus ideas, emociones y diferencias para convivir en armonía.",
+       "Practica la escucha asertiva expresando opiniones con respeto y atendiendo activamente a lo que dicen los demás."
+      ],
+      "2": [
+       "Reconoce la importancia del diálogo intercultural como medio para promover el respeto y la convivencia entre personas de diferentes culturas.",
+       "Valora la diversidad cultural, expresando actitudes de respeto y aceptación hacia las costumbres, creencias y tradiciones de los demás.",
+       "Participa en espacios de diálogo, escuchando y compartiendo ideas con respeto, reconociendo la diversidad como una riqueza para la comunidad."
+      ],
+      "3": [
+       "Comprende la importancia de la moral, reflexionando sobre sus valores y principios para tomar decisiones responsables y actuar correctamente en la sociedad.",
+       "Reconoce sus fortalezas y debilidades personales.",
+       "Identifica sus metas y sueños para el futuro.",
+       "Valora la importancia de tomar decisiones responsables."
+      ],
+      "4": [
+       "Reconoce la importancia de los valores personales y sociales en la construcción de su proyecto de vida, fortaleciendo el respeto, la responsabilidad y la honestidad.",
+       "Identifica sus habilidades, fortalezas y metas personales, estableciendo propósitos que contribuyan a su crecimiento y bienestar."
+      ]
+     }
+    },
+    {
+     "area": "INFORMÁTICA",
+     "ih": 2,
+     "aprendizajes": {
+      "1": [
+       "Aplicar herramientas tecnológicas en las diferentes áreas fundamentales para resolver problemas académicos.",
+       "Desarrollar habilidades digitales que apoyen la investigación y el pensamiento crítico en todas las asignaturas."
+      ],
+      "2": [
+       "Identifica los pasos básicos para elaborar gráficos en Microsoft PowerPoint de manera organizada.",
+       "Diseña gráficos sencillos en PowerPoint utilizando las herramientas adecuadas para presentar información.",
+       "Presenta información mediante gráficos claros y creativos, aplicando criterios básicos de organización y diseño."
+      ],
+      "3": [
+       "Identifica las etapas de un proyecto tecnológico.",
+       "Diseña soluciones tecnológicas para necesidades del entorno.",
+       "Construye un prototipo aplicando creatividad e innovación."
+      ],
+      "4": [
+       "Identifica las etapas para diseñar y desarrollar un proyecto tecnológico, teniendo en cuenta una necesidad y la búsqueda de posibles soluciones.",
+       "Utiliza herramientas de PowerPoint para organizar y presentar información relacionada con un proyecto tecnológico."
+      ]
+     }
+    },
+    {
+     "area": "LECTORES IDÓNEOS",
+     "ih": 1,
+     "aprendizajes": {
+      "1": [
+       "Desarrolla la capacidad de comprender textos identificando ideas principales y secundarias, interpretando la intención del autor y estableciendo relaciones entre la información explícita e implícita"
+      ],
+      "2": [
+       "Analiza textos de manera crítica, estableciendo relaciones entre su contenido, propósito y contexto para expresar opiniones fundamentadas. • Comprende e interpreta la información explícita e implícita de diversos textos, identificando sus ideas principales y secundarias."
+      ],
+      "3": [
+       "Fortalece la lectura y la comprensión de textos acordes a su nivel."
+      ],
+      "4": [
+       "Fortalece la comprensión lectora mediante la lectura de diversos textos, desarrollando el gusto por leer y enriqueciendo su vocabulario."
+      ]
+     }
+    },
+    {
+     "area": "EMPRENDIMIENTO EMPRESARIAL",
+     "ih": 2,
+     "aprendizajes": {
+      "1": [
+       "Entiende el concepto de Emprendimiento Empresarial e Idea de Negocio.",
+       "Identifica cuales son las habilidades de un emprendedor."
+      ],
+      "2": [
+       "Reconoce y aplica estrategias básicas de venta, como el conocimiento del producto, la comunicación con seguridad, la buena presentación personal, el uso de las redes sociales y la atención al cliente, para promover un producto o servicio de manera efectiva.",
+       "Identifica la importancia de administrar adecuadamente los recursos económicos de un emprendimiento, diferenciando ingresos, gastos, ahorro e inversión para favorecer la sostenibilidad y el crecimiento de la empresa."
+      ],
+      "3": [
+       "Comprende la estructura básica de una empresa: Producto, servicio, clientes, tipos de empresa.",
+       "Propone ideas de negocio y desarrolla actividades prácticas."
+      ],
+      "4": [
+       "Reconoce y aplica conceptos básicos de emprendimiento, administración, creatividad, innovación, publicidad y estrategias de venta en el desarrollo de ideas de negocio."
+      ]
+     }
+    }
+   ]
+  },
+  "9": {
+   "directorGrupo": "RITA INFANTE",
+   "areas": [
+    {
+     "area": "ESPAÑOL",
+     "ih": 3,
+     "aprendizajes": {
+      "1": [
+       "Elabora textos coherentes y organizados, aplicando las etapas de planeación, escritura y revisión, según la intención comunicativa y el tipo de texto solicitado.",
+       "Comprende y produce discursos orales y escritos, identificando su estructura, propósito y elementos comunicativos.",
+       "Reconoce las principales características de la literatura precolombina, valorando sus mitos, leyendas y tradiciones orales como parte del patrimonio cultural de los pueblos indígenas."
+      ],
+      "2": [
+       "Identifica e interpreta la literatura latinoamericana, reconociendo sus principales movimientos, autores, obras y su relación con el contexto histórico, social y cultural.",
+       "Comprende las características del Modernismo y el Vanguardismo, identificando sus principales representantes, recursos literarios y aportes a la evolución de la literatura hispanoamericana.",
+       "Demuestra claridad para identificar los sistemas de símbolos presentes en textos literarios, analizando su significado y la intención comunicativa dentro de las manifestaciones de la literatura vanguardista."
+      ],
+      "3": [
+       "Comprende las características del boom latinoamericano, el realismo mágico y fantástico, e identifica sus principales autores y recursos literarios.",
+       "Reconoce la estructura de la entrevista y la reseña crítica, y emplea figuras retóricas para interpretar y producir textos orales y escritos.",
+       "Valora la literatura latinoamericana como una forma de expresión cultural que permite comprender la realidad social, histórica y cultural de los pueblos, mediante el análisis de sus obras y autores representativos."
+      ],
+      "4": [
+       "Reconoce las características principales de la literatura contemporánea.",
+       "Identifica autores representativos de la literatura contemporánea y sus obras más importantes.",
+       "Comprende las características y la importancia de la literatura juvenil."
+      ]
+     }
+    },
+    {
+     "area": "MATEMATICAS Y GEOMETRIA",
+     "ih": 4,
+     "aprendizajes": {
+      "1": [
+       "Realiza la potenciación de números reales.",
+       "Aplica la potenciación en notación científica.",
+       "Utiliza las propiedades de la radicación de números reales."
+      ],
+      "2": [
+       "Identifica las generalidades de los números complejos.",
+       "Realiza operaciones entre números complejos: adición, sustracción, multiplicación y división."
+      ],
+      "3": [
+       "Identifica y representa funciones lineales y cuadráticas.",
+       "Determina la ecuación de la recta y resuelve sistemas de ecuaciones lineales.",
+       "Identifica y caracteriza variables cuantitativas según sus valores numéricos."
+      ],
+      "4": [
+       "Identifica las características y propiedades de la función exponencial.",
+       "Resuelve ejercicios de función exponencial mediante tablas y gráficas.",
+       "Identifica y clasifica cuerpos geométricos tridimensionales según sus características."
+      ]
+     }
+    },
+    {
+     "area": "CIENCIAS SOCIALES",
+     "ih": 4,
+     "aprendizajes": {
+      "1": [
+       "Comprende las causas, desarrollo y consecuencias de la Primera Guerra Mundial.",
+       "Analiza el periodo de entreguerras y la Segunda Guerra Mundial.",
+       "Reconoce las características culturales y económicas de Colombia, identificando sus transformaciones históricas y comprendiendo la diversidad cultural como parte fundamental de la identidad nacional."
+      ],
+      "2": [
+       "Interpreta con fluidez la evolución de la economía colombiana, identificando sus principales actividades económicas y los factores que han influido en su desarrollo a través del tiempo.",
+       "Relaciona y comprende las causas y consecuencias de la crisis económica de 1929, reconociendo su impacto en los ámbitos económico, social y político, tanto en Colombia como en el mundo.",
+       "Describe la evolución histórica de los gobiernos populistas, identificando sus principales características y su influencia en la transformación política y social de América Latina."
+      ],
+      "3": [
+       "Comprende la situación internacional a mediados del siglo XX, reconoce la creación de la ONU y analiza los principales cambios políticos y sociales de este periodo.",
+       "Explica las características de los países comunistas, el papel de la Unión Soviética, su disolución y los cambios políticos ocurridos en Europa.",
+       "Relaciona los acontecimientos políticos y sociales de mediados del siglo XX con las transformaciones del orden mundial, identificando sus causas y consecuencias en las relaciones internacionales."
+      ],
+      "4": [
+       "Comprende los principales procesos históricos y transformaciones de América Latina contemporánea.",
+       "Explica los acontecimientos más importantes de Colombia entre 1974 y 1990.",
+       "Identifica los principales hechos y decisiones políticas durante el gobierno de Álvaro Uribe Vélez (2002-2010)."
+      ]
+     }
+    },
+    {
+     "area": "CIENCIAS NATURALES",
+     "ih": 3,
+     "aprendizajes": {
+      "1": [
+       "Comprende los principios básicos de la genética mendeliana, reconociendo cómo se transmiten los rasgos hereditarios de generación en generación.",
+       "Identifica características de la genética humana, relacionando la herencia con rasgos físicos y algunas condiciones presentes en los seres humanos.",
+       "Reconoce nociones básicas de genética molecular, comprendiendo la relación entre ADN, genes y la expresión de las características de los seres vivos."
+      ],
+      "2": [
+       "Comprende el origen y la evolución de la vida.",
+       "Explica la genética de poblaciones y el proceso de especiación.",
+       "Aplica la investigación científica para comprender los procesos biológicos."
+      ],
+      "3": [
+       "Comprende el proceso de la evolución, reconociendo los cambios que han experimentado los seres vivos a lo largo del tiempo.",
+       "Reconoce las etapas de la evolución de la Tierra, identificando los principales cambios que han permitido el desarrollo de la vida.",
+       "Analiza las características de las poblaciones ecológicas, identificando los factores que influyen en su crecimiento y distribución."
+      ],
+      "4": [
+       "Reconoce la organización de los elementos químicos en la tabla periódica según sus símbolos y números atómicos, y comprende cómo se combinan los la vida cotidiana."
+      ]
+     }
+    },
+    {
+     "area": "EDU. FISICA, RECREACION Y DEPORTES",
+     "ih": 1,
+     "aprendizajes": {
+      "1": [
+       "Aplica esquemas motrices básicos y combinados, mejorando la coordinación, el equilibrio y el control corporal en diferentes actividades.",
+       "Desarrolla cualidades físicas como fuerza, resistencia, velocidad y coordinación, mediante ejercicios y actividades con implementos como bastones."
+      ],
+      "2": [
+       "Ejecuta correctamente el rollo adelante y el rollo atrás, fortaleciendo el equilibrio y la coordinación corporal.",
+       "Desarrolla las habilidades básicas del voleibol mediante la práctica de sus fundamentos técnicos.",
+       "Participa en actividades de iniciación deportiva aplicando las normas básicas, el trabajo en equipo y el respeto por los compañeros."
+      ],
+      "3": [
+       "Participa en circuitos de ejercicios, desarrollando habilidades motrices, coordinación y equilibrio.",
+       "Realiza actividades de relevos, demostrando agilidad, trabajo en equipo y respeto por las reglas.",
+       "Practica el trote y las caminatas, fortaleciendo la resistencia física y promoviendo hábitos de vida saludable."
+      ],
+      "4": [
+       "Desarrolla habilidades motrices mediante circuitos de ejercicios con aros, conos y pelotas.",
+       "Mejora la coordinación, el equilibrio y la agilidad a través de actividades físicas.",
+       "Participa activamente en circuitos, demostrando disciplina, esfuerzo y trabajo en equipo."
+      ]
+     }
+    },
+    {
+     "area": "ARTISTICA",
+     "ih": 3,
+     "aprendizajes": {
+      "1": [
+       "Reconoce, analiza y aplica de manera intencionada los elementos morfológicos (punto, línea, plano y forma) y las dimensiones del color (tinte, saturación y valor).",
+       "Reconoce y pone en práctica los pasos básicos del joropo.",
+       "Reconoce y ejecuta las notas básicas en la flauta dulce"
+      ],
+      "2": [
+       "Reconoce y aplica las formas positivas y negativas en composiciones artísticas.",
+       "Interpreta melodías sencillas con la flauta, siguiendo instrucciones y demostrando coordinación y sentido del ritmo.",
+       "Ejecuta el baile del joropo demostrando coordinación, ritmo y expresión corporal, valorando su significado cultural."
+      ],
+      "3": [
+       "Reconoce y ejecuta los pasos básicos de la CHAMPETA, demostrando coordinación corporal, ritmo y expresión artística.",
+       "Interpreta canciones navideñas sencillas en flauta dulce.",
+       "Desarrolla la creatividad y la motricidad fina mediante el moldeado de alambre y plastilina, y el doblado de papel."
+      ],
+      "4": [
+       "Reconoce y utiliza materiales en diferentes creaciones artísticas.",
+       "Interpreta canciones navideñas utilizando el lenguaje corporal.",
+       "Elabora figuras artísticas mediante la técnica de moldeado de papel remojado y triturado, dando forma y volumen a diferentes creaciones."
+      ]
+     }
+    },
+    {
+     "area": "INGLÉS",
+     "ih": 3,
+     "aprendizajes": {
+      "1": [
+       "Comprende y utiliza expresiones modales para comunicar obligación, necesidad, certeza, recomendación y posibilidad en situaciones cotidianas.",
+       "Intercambia información sencilla sobre normas, responsabilidades, deberes y requisitos relacionados con diferentes trabajos.",
+       "Formula y responde preguntas sobre reglas, obligaciones y herramientas necesarias para realizar determinadas actividades.",
+       "Expresa consejos y realiza solicitudes de manera cortés en situaciones comunicativas habituales."
+      ],
+      "2": [
+       "Comprende y utiliza adjetivos para describir sentimientos y explicar sus causas.",
+       "Intercambia información sencilla sobre costumbres y tradiciones de diferentes contextos.",
+       "Expresa arrepentimiento o reflexión sobre acciones pasadas utilizando estructuras con should have.",
+       "Comprende y emplea modales de posibilidad en pasado para formular hipótesis sobre situaciones anteriores.",
+       "Expresa opiniones sobre personas y acontecimientos y relaciona ideas mediante conectores de causa y efecto."
+      ],
+      "3": [
+       "Comprende y comunica información relacionada con el clima y las condiciones del tiempo atmosférico.",
+       "Utiliza el presente simple para describir acciones habituales o repetidas y el pasado simple para referirse a hechos terminados.",
+       "Intercambia información sobre experiencias y logros utilizando el presente perfecto.",
+       "Expresa experiencias de vida y formula preguntas utilizando ever y never.",
+       "Utiliza for y since para indicar la duración o el punto de inicio de experiencias y situaciones.",
+       "Participa en entrevistas sencillas relacionadas con experiencias y perfiles laborales."
+      ],
+      "4": [
+       "Comprende y utiliza vocabulario relacionado con la tecnología y los dispositivos de uso cotidiano.",
+       "Identifica y emplea la voz pasiva para describir procesos, dispositivos e inventos.",
+       "Utiliza la voz pasiva en tiempos presente, pasado y futuro para comunicar información sobre creaciones e invenciones.",
+       "Comprende y construye expresiones en voz pasiva acompañadas de verbos modales.",
+       "Describe hábitos y rutinas del pasado que ya no se realizan utilizando would y used to."
+      ]
+     }
+    },
+    {
+     "area": "EDUCACIÓN RELIGIOSA",
+     "ih": 1,
+     "aprendizajes": {
+      "1": [
+       "Reconoce al ser humano como un ser social, comprendiendo la importancia de la convivencia y el respeto en las relaciones con los demás.",
+       "Desarrolla el sentido de pertenencia, valorando su familia, institución educativa y comunidad como espacios de crecimiento personal y social."
+      ],
+      "2": [
+       "Reconoce el origen de la vida desde la perspectiva de la fe y los valores cristianos.",
+       "Expresa con claridad y respeto sus ideas y reflexiones sobre temas religiosos.",
+       "Valora la vida como un don de Dios y promueve actitudes de respeto hacia sí mismo, los demás y la creación."
+      ],
+      "3": [
+       "Reconoce los rasgos de la personalidad de Jesús, comprendiendo la importancia del amor, la humildad, el respeto y la solidaridad en la vida cotidiana.",
+       "Valora la gratitud como una actitud de vida, expresando agradecimiento a DIOS y a las personas que contribuyen a su bienestar."
+      ],
+      "4": [
+       "Comprende la importancia de la convivencia basada en el respeto, la tolerancia y la solidaridad.",
+       "Reconoce los valores y las virtudes como cualidades que ayudan a ser mejores personas.",
+       "Identifica y practica normas y reglas que favorecen el respeto, el orden y la sana convivencia."
+      ]
+     }
+    },
+    {
+     "area": "ETICA E INTELIGENCIA EMOCIONAL",
+     "ih": 1,
+     "aprendizajes": {
+      "1": [
+       "Reconocer la importancia del respeto hacia la diversidad sexual, promoviendo actitudes de inclusión y rechazando cualquier forma de homofobia en la convivencia social.",
+       "Valorar el desarrollo de la identidad personal y la libertad de expresión como derechos fundamentales que fortalecen la dignidad y el respeto entre las personas."
+      ],
+      "2": [
+       "Analiza la importancia del diálogo intercultural como herramienta para fortalecer la convivencia, el respeto y la construcción de una sociedad inclusiva.",
+       "Reconoce la diversidad cultural como un valor que enriquece la identidad personal y colectiva, promoviendo el respeto por las diferencias.",
+       "Argumenta sus ideas con respeto en espacios de diálogo, valorando las distintas perspectivas y favoreciendo la resolución pacífica de conflictos desde el reconocimiento de la diversidad."
+      ],
+      "3": [
+       "Comprende la importancia de la moral, reflexionando sobre sus valores y principios para tomar decisiones responsables y actuar correctamente en la sociedad.",
+       "Define metas personales, académicas y profesionales.",
+       "Analiza sus decisiones y sus consecuencias para el futuro.",
+       "Diseña estrategias para alcanzar sus objetivos de vida."
+      ],
+      "4": [
+       "Analiza cómo los valores éticos y morales influyen en la toma de decisiones y en la construcción de un proyecto de vida responsable.",
+       "Formula metas personales, académicas y sociales a corto, mediano y largo plazo, teniendo en cuenta sus principios, responsabilidades y aspiraciones."
+      ]
+     }
+    },
+    {
+     "area": "INFORMÁTICA",
+     "ih": 2,
+     "aprendizajes": {
+      "1": [
+       "Identificar los conceptos básicos de la tecnología y su importancia en la vida diaria.",
+       "Diseñar una propuesta sencilla de proyecto tecnológico utilizando Microsoft Word."
+      ],
+      "2": [
+       "Planifica y ejecuta las actividades del proyecto tecnológico, cumpliendo las etapas establecidas y los tiempos previstos.",
+       "Aplica conocimientos, herramientas y recursos tecnológicos para desarrollar soluciones a una problemática planteada.",
+       "Evalúa los resultados del proyecto, proponiendo mejoras y sustentando el proceso realizado con responsabilidad y trabajo colaborativo."
+      ],
+      "3": [
+       "Planifica videos creativos con un propósito definido.",
+       "Utiliza herramientas digitales para editar videos.",
+       "Presenta videos originales aplicando creatividad y comunicación."
+      ],
+      "4": [
+       "Diseña y estructura proyectos tecnológicos mediante la planificación de objetivos, recursos, procedimientos y posibles soluciones a problemas del entorno.",
+       "Elabora presentaciones en PowerPoint para sustentar proyectos tecnológicos, integrando textos, imágenes, gráficos, animaciones y herramientas de diseño."
+      ]
+     }
+    },
+    {
+     "area": "LECTORES IDÓNEOS",
+     "ih": 1,
+     "aprendizajes": {
+      "1": [
+       "Desarrolla la capacidad de comprender textos identificando ideas principales y secundarias, interpretando la intención del autor y estableciendo relaciones entre la información explícita e implícita."
+      ],
+      "2": [
+       "Analiza textos de manera crítica, estableciendo relaciones entre su contenido, propósito y contexto para expresar opiniones fundamentadas.",
+       "Comprende e interpreta la información explícita e implícita de diversos textos, identificando sus ideas principales y secundarias."
+      ],
+      "3": [
+       "Fortalece la lectura y la comprensión de textos acordes a su nivel."
+      ],
+      "4": [
+       "Fortalece la comprensión lectora mediante la lectura de diversos textos, desarrollando el gusto por leer y enriqueciendo su vocabulario."
+      ]
+     }
+    },
+    {
+     "area": "EMPRENDIMIENTO EMPRESARIAL",
+     "ih": 2,
+     "aprendizajes": {
+      "1": [
+       "Comprende el concepto de Emprendimiento Empresarial e Idea de Negocio.",
+       "Identifica cuales son las habilidades de un emprendedor."
+      ],
+      "2": [
+       "Reconoce y aplica estrategias básicas de venta, como el conocimiento del producto, la comunicación con seguridad, la buena presentación personal, el uso de las redes sociales y la atención al cliente, para promover un producto o servicio de manera efectiva.",
+       "Identifica la importancia de administrar adecuadamente los recursos económicos de un emprendimiento, diferenciando ingresos, gastos, ahorro e inversión para favorecer la sostenibilidad y el crecimiento de la empresa."
+      ],
+      "3": [
+       "Comprende la estructura básica de una empresa: Producto, servicio, clientes, tipos de empresa.",
+       "Propone ideas de negocio y desarrolla actividades prácticas."
+      ],
+      "4": [
+       "Reconoce y aplica conceptos básicos de emprendimiento, administración, creatividad, innovación, publicidad y estrategias de venta en el desarrollo de ideas de negocio."
+      ]
+     }
+    }
+   ]
+  }
+ },
+ "pendientes": [
+  "Grado 4, INGLES: la intensidad horaria no estaba en el Word; se puso 3 provisional.",
+  "Grado 4, EDUCACION RELIGIOSA: la intensidad horaria no estaba en el Word; se puso 1 provisional.",
+  "Grado 4, ETICA Y VALORES: la intensidad horaria no estaba en el Word; se puso 2 provisional.",
+  "Grado 4, INFORMÁTICA: la intensidad horaria no estaba en el Word; se puso 2 provisional.",
+  "Grado 4, LECTORES IDÓNEOS: la intensidad horaria no estaba en el Word; se puso 1 provisional.",
+  "Grado 6, EMPRENDIMIENTO EMPRESARIAL: el Word no trae aprendizajes del periodo 4.",
+  "Grado 7, EDUCACIÓN RELIGIOSA: el Word no trae aprendizajes del periodo 4.",
+  "Grado 7, EMPRENDIMIENTO EMPRESARIAL: el Word no trae aprendizajes del periodo 4.",
+  "Grado 8, LECTORES IDÓNEOS: la intensidad horaria no estaba en el Word; se puso 1 provisional.",
+  "Grado 8, EMPRENDIMIENTO EMPRESARIAL: la intensidad horaria no estaba en el Word; se puso 2 provisional.",
+  "Grado 7, periodo 2: en el Word \"INFORMÁTICA\" aparece dos veces; se unieron los 6 aprendizajes en una sola área.",
+  "Grado 6, periodo 2: en el Word \"CIENCIAS SOCIALES\" aparece dos veces; la segunda se tomó como CIENCIAS NATURALES por su contenido.",
+  "Grado 7, MATEMATICAS Y GEOMETRIA, periodo 4: el Word decía \"Geometría para ambos\" en medio de los aprendizajes; parece una nota interna y se quitó. Confirmar con la rectora."
+ ],
+ "preescolar": {
+  "directorGrupo": "VERONICA ORTIZ",
+  "propositos": [
+   "Las niñas y los niños desarrollan la seguridad, confianza y aceptación de su persona creando vínculos de afectividad por todo lo que lo rodea y caracterizándose como sujeto de derecho a un nombre, familia, cultura y nacionalidad.",
+   "Las niñas y los niños se contemplan como mediadores de los demás en las distintas formas de comunicación, articulando la comprensión y el lenguaje para convertirlos en una fuente de disfrute en las relaciones sociales.",
+   "Las niñas y los niños enfrentan experiencias de aprendizaje con el medio físico, social y natural que lo rodea, estableciendo relaciones espaciales entre los objetos para generar procesos que llevan a la noción numérica."
+  ]
+ }
+}

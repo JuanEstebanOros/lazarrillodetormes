@@ -27,6 +27,14 @@ export default function AboutSection() {
       >
         <Image src="/images/mancha-pintura.png" alt="" fill className="object-contain" />
       </div>
+      <Image
+        src="/images/adornos/aves.svg"
+        alt=""
+        aria-hidden="true"
+        width={220}
+        height={110}
+        className="lz-birds absolute right-[6%] top-4 md:top-10 w-[110px] md:w-[170px] h-auto opacity-55 pointer-events-none select-none"
+      />
 
       <div className="relative z-10 max-w-[1160px] mx-auto">
         <SectionHeading

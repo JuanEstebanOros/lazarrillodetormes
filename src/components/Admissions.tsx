@@ -36,16 +36,24 @@ export default function Admissions() {
   const [activeLevel, setActiveLevel] = useState<LevelTabId>("preescolar");
 
   return (
-    <section id="admisiones" className="bg-ink py-16 sm:py-[88px] px-5 sm:px-8">
-      <div className="max-w-[1160px] mx-auto">
+    <section id="admisiones" className="relative overflow-hidden bg-ink py-16 sm:py-[88px] px-5 sm:px-8">
+      <Image
+        src="/images/adornos/laurel.svg"
+        alt=""
+        aria-hidden="true"
+        width={192}
+        height={300}
+        className="absolute -right-2.5 top-[30px] h-[300px] w-auto opacity-[0.22] -scale-x-100 -rotate-[10deg] pointer-events-none select-none"
+      />
+      <div className="relative max-w-[1160px] mx-auto">
         <div className="max-w-2xl mx-auto text-center mb-11">
           <span className="text-yellow font-bold text-xs uppercase tracking-wider">Admisiones</span>
-          <h2 className="font-display text-3xl sm:text-4xl font-extrabold mt-3 leading-tight text-white">
+          <h2 data-reveal className="font-display text-3xl sm:text-4xl font-extrabold mt-3 leading-tight text-white">
             Matricula a tu hijo o hija con nosotros
           </h2>
         </div>
 
-        <div className="grid gap-5 mb-14 [grid-template-columns:repeat(auto-fit,minmax(200px,1fr))]">
+        <div className="grid gap-5 mb-14 [grid-template-columns:repeat(auto-fit,minmax(200px,1fr))]" data-reveal-group>
           {admSteps.map((paso) => (
             <div key={paso.num} className="bg-dark-soft rounded-2xl p-6">
               <div className="font-display font-extrabold text-2xl text-yellow mb-2.5">{paso.num}</div>
@@ -82,7 +90,7 @@ export default function Admissions() {
 
         <div className="bg-cream rounded-[20px] p-6 sm:p-10 mt-6">
           <h3 className="font-display text-xl font-bold mb-5 text-center">Uniforme institucional</h3>
-          <div className="grid gap-6 [grid-template-columns:repeat(auto-fit,minmax(230px,1fr))]">
+          <div className="grid gap-6 [grid-template-columns:repeat(auto-fit,minmax(230px,1fr))]" data-reveal-group>
             {uniforms.map((u) => (
               <div key={u.src}>
                 <div className="relative w-full aspect-[3/4] rounded-xl overflow-hidden bg-cream">
@@ -97,7 +105,7 @@ export default function Admissions() {
 
         <div className="text-center mt-10">
           <GooeyButton
-            href="#contacto"
+            href="/contacto"
             color="var(--color-yellow)"
             hoverTextColor="var(--color-ink)"
             className="font-bold text-base px-8 py-4"

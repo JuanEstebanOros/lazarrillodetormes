@@ -1,4 +1,5 @@
 import type { AnchorHTMLAttributes, ButtonHTMLAttributes, CSSProperties, ReactNode } from "react";
+import Link from "next/link";
 
 type GooeyColors = {
   /** Border, text (initial) and blob fill color. */
@@ -47,8 +48,21 @@ export default function GooeyButton({
     );
   }
 
+  const { href, ...anchorRest } = rest as AnchorHTMLAttributes<HTMLAnchorElement>;
+
+  // Rutas internas ("/admisiones", "/vida-escolar#noticias") van con <Link> para navegar sin
+  // recargar la página (y con la transición del escudo).
+  if (href?.startsWith("/")) {
+    return (
+      <Link href={href} className={`gooey-btn ${className}`} style={style} {...anchorRest}>
+        {blobs}
+        <span className="gooey-btn__label">{children}</span>
+      </Link>
+    );
+  }
+
   return (
-    <a className={`gooey-btn ${className}`} style={style} {...(rest as AnchorHTMLAttributes<HTMLAnchorElement>)}>
+    <a href={href} className={`gooey-btn ${className}`} style={style} {...anchorRest}>
       {blobs}
       <span className="gooey-btn__label">{children}</span>
     </a>

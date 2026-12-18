@@ -1,9 +1,22 @@
 export const motto = "Aprender para transformar el mundo";
 
+/** Portada (/): textos, datos y foto de fondo. Editables desde /admin/contenido → "Portada". */
+export const portada = {
+  lema: "Educamos con amor, formamos en valores y sembramos autonomía: raíces vichadenses para un futuro sin límites.",
+  parrafo:
+    "Acompañamos a las familias de Puerto Carreño desde preescolar hasta noveno grado, con un enfoque humanista, cercano y con énfasis en inglés.",
+  imagen: "/images/hero-laboratorio.jpg",
+  datos: [
+    { valor: "2018", texto: "Año de fundación" },
+    { valor: "3 niveles", texto: "Preescolar a 9° grado" },
+    { valor: "Inglés", texto: "Énfasis desde preescolar" },
+  ],
+};
+
 export const symbols = {
   escudo: {
     title: "Escudo institucional",
-    image: "/images/logo.jpg",
+    image: "/images/LogoNuevo.jpg",
     description:
       "El escudo reúne, sobre un hexágono naranja enmarcado por un aro amarillo, la figura sonriente de un niño rodeado de símbolos del aprendizaje —números, letras, un átomo y una idea luminosa—, como recordatorio de que la ciencia, la lectoescritura y la creatividad son el corazón de la formación Lazarillo. La cinta gris en la base lleva inscrito el lema institucional.",
   },
@@ -102,7 +115,7 @@ export const levels = [
   },
   {
     name: "Básica secundaria",
-    age: "12 a 17 años",
+    age: "Grados 6° a 9°",
     desc: "Formación humanista que prepara a nuestros jóvenes para ser autónomos, con énfasis en inglés y competentes en el uso de la tecnología.",
   },
 ];
@@ -133,9 +146,8 @@ export const diffs = [
 export const gallery = [
   { id: "foto-01", caption: "Campeones intercolegiados", src: "/images/galeria/01-trofeo-ganador.jpg" },
   { id: "foto-02", caption: "Comunidad educativa", src: "/images/galeria/02-comunidad-mural.jpg" },
-  { id: "foto-03", caption: "Formación institucional", src: "/images/galeria/03-formacion-institucional.jpg" },
-  { id: "foto-04", caption: "Equipo directivo", src: "/images/galeria/04-equipo-directivo.jpg" },
-  { id: "foto-05", caption: "Origen de nuestro nombre", src: "/images/galeria/05-origen-del-nombre.jpg" },
+  { id: "foto-04", caption: "Equipo directivo", src: "/images/duenos.png" },
+  { id: "foto-05", caption: "Origen de nuestro nombre", src: "/images/IMGABUELO.jpeg" },
   { id: "foto-06", caption: "Actividad en el aula", src: "/images/galeria/06-actividad-aula-2.jpg" },
   { id: "foto-07", caption: "Baloncesto", src: "/images/galeria/07-baloncesto-1.jpg" },
   { id: "foto-08", caption: "Baloncesto", src: "/images/galeria/08-baloncesto-2.jpg" },
@@ -153,6 +165,16 @@ export const gallery = [
   { id: "foto-20", caption: "Baloncesto", src: "/images/galeria/20-baloncesto-4.jpg" },
 ];
 
+/**
+ * Noticias iniciales: las crea prisma/seed.ts y las muestra News.tsx como respaldo
+ * solo cuando la consulta a la base de datos falla.
+ * Ojo: noticia2.jpg es el periódico del 27 de abril y noticia1.jpg el del 11 de mayo.
+ */
+export const noticiasIniciales = [
+  { titulo: "Nuestra promesa al futuro", fecha: "2026-04-27", imagenUrl: "/images/noticias/noticia2.jpg" },
+  { titulo: "Ciencia que encanta: nuestro laboratorio", fecha: "2026-05-11", imagenUrl: "/images/noticias/noticia1.jpg" },
+];
+
 export const admSteps = [
   { num: "1", text: "Contáctanos y agenda una visita a nuestras instalaciones." },
   { num: "2", text: "Conoce nuestro Proyecto Educativo Institucional (PEI) y enfoque pedagógico." },
@@ -163,7 +185,7 @@ export const admSteps = [
 export const levelTabs = [
   { id: "preescolar", label: "Preescolar" },
   { id: "primaria", label: "Primaria" },
-  { id: "secundaria", label: "Bachillerato" },
+  { id: "secundaria", label: "Secundaria" },
 ] as const;
 
 export type LevelTabId = (typeof levelTabs)[number]["id"];

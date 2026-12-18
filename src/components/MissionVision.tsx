@@ -16,7 +16,7 @@ export default async function MissionVision() {
   ];
 
   return (
-    <div className="grid gap-6 mb-14 [grid-template-columns:repeat(auto-fit,minmax(280px,1fr))]">
+    <div className="grid gap-6 mb-14 [grid-template-columns:repeat(auto-fit,minmax(280px,1fr))]" data-reveal-group>
       {cards.map((card) => (
         <div key={card.title} className="bg-white rounded-2xl p-8 border border-border">
           <h3 className="font-display text-xl font-bold mb-3 text-gold">{card.title}</h3>
