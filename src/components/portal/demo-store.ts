@@ -92,7 +92,7 @@ function readSession(): SesionDemo | null {
       // Una sesión de una versión anterior del prototipo (sin cuenta vigente) no sirve.
       const cuenta = saved ? DEMO_ACCOUNTS[saved.email] : undefined;
       if (cuenta) {
-        const { pass: _omit, ...rest } = cuenta;
+        const { passHash: _omit, ...rest } = cuenta;
         void _omit;
         session = { email: saved!.email, ...rest };
       } else session = null;

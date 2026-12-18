@@ -138,10 +138,11 @@ export interface CuentaDemo {
   materias?: Partial<Record<ClaveGrado, string[]>>;
   /** Solo estudiantes. */
   estudianteId?: string;
-  pass: string;
+  /** SHA-256 de "correo:contraseña" (la contraseña no queda escrita en el código). */
+  passHash: string;
 }
 
-export interface SesionDemo extends Omit<CuentaDemo, "pass"> {
+export interface SesionDemo extends Omit<CuentaDemo, "passHash"> {
   email: string;
 }
 
@@ -265,67 +266,63 @@ const nombrePropio = (s: string) =>
   s.toLocaleLowerCase("es-CO").replace(/(^|\s)(\p{L})/gu, (_, sp: string, l: string) => sp + l.toLocaleUpperCase("es-CO"));
 
 /**
- * TODO (fase de lógica): quitar. Cuentas de prueba del prototipo; el login real va con
- * NextAuth (usuarios en la base de datos, contraseñas con bcrypt y rol estudiante/docente/rectoría).
+ * Cuentas del portal (fase demo).
+ * TODO (fase de lógica): pasar a NextAuth con usuarios en la base de datos, contraseñas con
+ * bcrypt y roles. Hoy la validación es en el navegador: sirve para mostrar la plataforma, NO
+ * para guardar datos reales de estudiantes.
  */
-export const DEMO_PASSWORD = "Lazarillo2026";
 const DOMINIO = "ielazarillodetormes.edu.co";
 
 export const correoDocente = (grado: string) =>
   grado === "0" ? `docente.transicion@${DOMINIO}` : `docente${grado}@${DOMINIO}`;
-export const CORREO_RECTORIA = `rectoria@${DOMINIO}`;
-export const CORREO_ESTUDIANTE = `sofia.ramirez@${DOMINIO}`;
-export const CORREO_PSICOLOGIA = `psicologia@${DOMINIO}`;
 
+/** Docentes con datos de demostración (notas, tareas). Solo el de 7° tiene cuenta de acceso. */
 export const DOCENTES_DEMO = [
   { grado: "1", materias: { "1": ["ESPAÑOL"], "5": ["ESPAÑOL"], "7": ["ESPAÑOL"] } },
   { grado: "7", materias: { "1": ["CIENCIAS NATURALES"], "5": ["CIENCIAS NATURALES"], "7": ["MATEMATICAS Y GEOMETRIA", "CIENCIAS NATURALES"] } },
   { grado: "0", materias: { "0": ["Preescolar"], "1": ["INGLES"], "7": ["INGLÉS"] } },
 ] satisfies { grado: ClaveGrado; materias: CuentaDemo["materias"] }[];
 
+const docentePruebas = DOCENTES_DEMO[1];
+const estudiantePruebas = buscarEstudiante("7-1")!;
+
+/** Calcula el hash con el que se compara la contraseña al iniciar sesión. */
+export async function hashClave(correo: string, clave: string): Promise<string> {
+  const datos = new TextEncoder().encode(`${correo}:${clave}`);
+  const digest = await crypto.subtle.digest("SHA-256", datos);
+  return Array.from(new Uint8Array(digest), (b) => b.toString(16).padStart(2, "0")).join("");
+}
+
 export const DEMO_ACCOUNTS: Record<string, CuentaDemo> = {
-  [CORREO_RECTORIA]: {
+  [`rectoria@${DOMINIO}`]: {
     role: "rectoria",
     name: nombrePropio("MAIRA ALEJANDRA LASSO CRUZ"),
     detail: "Rectoría · todos los grados",
-    pass: DEMO_PASSWORD,
+    passHash: "c59e28afbed8f62feeb4fdcde0b5a53133c1c857a26dc3747bbcfbadd4325b58",
   },
-  ...Object.fromEntries(
-    DOCENTES_DEMO.map(({ grado: g, materias }) => [
-      correoDocente(g),
-      {
-        role: "docente",
-        name: nombrePropio(directorDe(g)),
-        detail: `Director de grupo · ${nombreGrado(g)}`,
-        grado: g,
-        materias,
-        pass: DEMO_PASSWORD,
-      } satisfies CuentaDemo,
-    ]),
-  ),
-  [CORREO_ESTUDIANTE]: {
+  [`sistemas@${DOMINIO}`]: {
+    role: "rectoria",
+    name: "Sistemas",
+    detail: "Soporte técnico · todos los grados",
+    passHash: "61c9cab2ff1a5cd77b4ee35b49a06899722b4d824e6b41be9d5d280cf3123ab7",
+  },
+  // Cuentas para probar cambios antes de publicarlos.
+  [`pruebas.docente@${DOMINIO}`]: {
+    role: "docente",
+    name: nombrePropio(directorDe(docentePruebas.grado)),
+    detail: `Director de grupo · ${nombreGrado(docentePruebas.grado)} (pruebas)`,
+    grado: docentePruebas.grado,
+    materias: docentePruebas.materias,
+    passHash: "297eba59ed97015477396541c5c47d1c4672f46f34a6473ec12afc60f7775df4",
+  },
+  [`pruebas.estudiante@${DOMINIO}`]: {
     role: "estudiante",
-    name: "Sofía Ramírez Castro",
-    detail: "Grado 7°",
-    grado: "7",
-    estudianteId: "7-1",
-    pass: DEMO_PASSWORD,
+    name: estudiantePruebas.nombre,
+    detail: `${nombreGrado(estudiantePruebas.grado)} (pruebas)`,
+    grado: estudiantePruebas.grado,
+    estudianteId: estudiantePruebas.id,
+    passHash: "b3d8ffa7d7525dc208007e58b5bc8c03becccb141adbcfe36b9dede786c65329",
   },
-  ...Object.fromEntries([
-    [`isabella.moreno@${DOMINIO}`, "1-1"],
-    [`juliana.montoya@${DOMINIO}`, "5-1"],
-  ].map(([email, id]) => {
-    const estudiante = buscarEstudiante(id)!;
-    return [email, {
-      role: "estudiante",
-      name: estudiante.nombre,
-      detail: nombreGrado(estudiante.grado),
-      grado: estudiante.grado,
-      estudianteId: id,
-      pass: DEMO_PASSWORD,
-    } satisfies CuentaDemo];
-  })),
-  [CORREO_PSICOLOGIA]: { role: "psicologia", name: "Orientación escolar", detail: "Psicología", pass: DEMO_PASSWORD },
 };
 
 // ---------- Utilidades ----------

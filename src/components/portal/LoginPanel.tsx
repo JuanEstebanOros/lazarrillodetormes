@@ -5,11 +5,7 @@ import { useRouter } from "next/navigation";
 import { useCrestNavigate } from "@/components/CrestTransition";
 import { toast } from "@/components/Toaster";
 import { setDemoSession, useDemoSession } from "./demo-store";
-import {
-  DEMO_ACCOUNTS,
-  DEMO_PASSWORD,
-  ROL_TXT,
-} from "@/lib/demo-portal";
+import { DEMO_ACCOUNTS, hashClave } from "@/lib/demo-portal";
 import { toWhatsappUrl } from "@/lib/whatsapp";
 
 /*
@@ -19,11 +15,11 @@ import { toWhatsappUrl } from "@/lib/whatsapp";
  * MIT License, Copyright (c) Praashoo7 (Prashant)
  * Adaptado al acceso de la plataforma del colegio. Estilos (.lzf-*) en app/rediseno.css.
  * ============================================================
- * TODO (fase de lógica): conectar a NextAuth con roles (estudiante / docente). Hoy solo
- * valida que el correo y la contraseña no estén vacíos y entra con las cuentas de prueba de
- * src/lib/demo-portal.ts. El login de /admin es otro y no se toca.
+ * TODO (fase de lógica): conectar a NextAuth con roles (estudiante / docente). Hoy compara
+ * el hash de la contraseña con las cuentas de src/lib/demo-portal.ts. El login de /admin es
+ * otro y no se toca.
  */
-export default function LoginPanel({ showDemoAccounts }: { showDemoAccounts: boolean }) {
+export default function LoginPanel() {
   const session = useDemoSession();
   const router = useRouter();
   const navigate = useCrestNavigate();
@@ -42,7 +38,7 @@ export default function LoginPanel({ showDemoAccounts }: { showDemoAccounts: boo
     if (session) router.replace(`/${session.role}`);
   }, [session, router]);
 
-  function onSubmit(e: FormEvent<HTMLFormElement>) {
+  async function onSubmit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault();
     const mail = email.trim().toLowerCase();
     const okMail = /^\S+@\S+\.\S+$/.test(mail);
@@ -52,24 +48,17 @@ export default function LoginPanel({ showDemoAccounts }: { showDemoAccounts: boo
       return;
     }
     const account = DEMO_ACCOUNTS[mail];
-    if (!account || account.pass !== pass) {
+    if (!account || account.passHash !== (await hashClave(mail, pass))) {
       setMsg("El correo o la contraseña no son correctos.");
       setPass("");
       passRef.current?.focus();
       return;
     }
-    const { pass: _omit, ...rest } = account;
+    const { passHash: _omit, ...rest } = account;
     void _omit;
     setDemoSession({ email: mail, ...rest });
     navigate(`/${account.role}`);
     window.setTimeout(() => toast(`¡Hola, ${account.name.split(" ")[0]}!`), 900);
-  }
-
-  function fill(mail: string) {
-    setEmail(mail);
-    setPass(DEMO_PASSWORD);
-    setBad({ email: false, pass: false });
-    setMsg("");
   }
 
   return (
@@ -123,23 +112,6 @@ export default function LoginPanel({ showDemoAccounts }: { showDemoAccounts: boo
           Entrar
         </button>
       </form>
-
-      {/* Solo en desarrollo (npm run dev): atajos con las cuentas de prueba. */}
-      {showDemoAccounts && (
-        <label className="mt-6 block border-t border-dashed border-[#ddd1bb] pt-4 text-[13.5px] text-muted">
-          <b className="text-ink">Cuentas de prueba</b> (contraseña <b className="text-ink">{DEMO_PASSWORD}</b>):
-          <select
-            className="mt-2.5 block w-full min-h-[42px] px-3 rounded-[10px] border-[1.5px] border-border bg-white text-ink font-semibold text-base min-[901px]:text-[14px] cursor-pointer"
-            value={DEMO_ACCOUNTS[email.trim().toLowerCase()] ? email.trim().toLowerCase() : ""}
-            onChange={(e) => e.target.value && fill(e.target.value)}
-          >
-            <option value="">Elegir una cuenta…</option>
-            {Object.entries(DEMO_ACCOUNTS).map(([mail, cuenta]) => (
-              <option key={mail} value={mail}>{ROL_TXT[cuenta.role]} · {cuenta.name} · {cuenta.detail}</option>
-            ))}
-          </select>
-        </label>
-      )}
     </div>
   );
 }

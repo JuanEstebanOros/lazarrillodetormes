@@ -27,7 +27,7 @@ export default function IngresarPage() {
         </div>
       </section>
       <div className="grid min-w-0 place-items-center bg-[#f8f4eb] px-5 py-9 sm:p-10 lg:px-[clamp(2rem,5vw,5rem)]">
-        <LoginPanel showDemoAccounts={process.env.NODE_ENV !== "production"} />
+        <LoginPanel />
       </div>
     </div>
   );
